@@ -7811,20 +7811,6 @@
 "price": 0.99
 }
 },
-"1887626": {
-"hash": "1e90f5cd7c",
-"file": "cards/1887626-1e90f5cd7c.jpg",
-"concept": "C5",
-"family": "incontinence",
-"share": 0.517,
-"qc": true,
-"built": "2026-11-25T16:11:30",
-"from": {
-"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/05/Tena-Πάνες-Ενηλίκων-Proskin-Slip-Plus-XLarge-120-160εκ-Μηνιαια-Συσκευασία-90τεμ-330τεμ.png",
-"name": "Tena Πάνες Ενηλίκων Proskin Slip Plus XLarge (120-160εκ) Μηνιαια Συσκευασία 90τεμ (3*30τεμ)",
-"price": 89.99
-}
-},
 "1887638": {
 "hash": "6146e5621b",
 "file": "cards/1887638-6146e5621b.jpg",
@@ -25715,6 +25701,20 @@
 "image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/09/Asdaaf-Ameerat-Al-Arab-Eau-de-Parfum-Γυναικείο-Άρωμα-100ml-main-4411.webp",
 "name": "Asdaaf Ameerat Al Arab Eau de Parfum Γυναικείο Άρωμα 100ml",
 "price": 17.0
+}
+},
+"1887626": {
+"hash": "888180b760",
+"file": "cards/1887626-888180b760.jpg",
+"concept": "C5",
+"family": "incontinence",
+"share": 0.517,
+"qc": true,
+"built": "2026-11-28T21:49:05",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/05/Tena-Πάνες-Ενηλίκων-Proskin-Slip-Plus-XLarge-120-160εκ-Μηνιαια-Συσκευασία-90τεμ-330τεμ.png",
+"name": "Tena Πάνες Ενηλίκων Proskin Slip Plus XLarge (120-160εκ) Μηνιαια Συσκευασία 90τεμ (3*30τεμ)",
+"price": 88.49
 }
 }
 }
