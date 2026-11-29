@@ -25716,5 +25716,47 @@
 "name": "Tena Πάνες Ενηλίκων Proskin Slip Plus XLarge (120-160εκ) Μηνιαια Συσκευασία 90τεμ (3*30τεμ)",
 "price": 88.49
 }
+},
+"1971667": {
+"hash": "96b047a234",
+"file": "cards/1971667-96b047a234.jpg",
+"concept": "C5",
+"family": "korean",
+"share": 0.354,
+"qc": true,
+"built": "2026-11-29T17:55:21",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/11/cosrx-the-blue-peptide-bakuchiol-plump-bounce-cream-50ml-main.webp",
+"name": "Cosrx The Blue Peptide Bakuchiol Plump Bounce Cream Κρέμα Προσώπου για Ενυδάτωση, Αντιγήρανση & Σύσφιξη με Υαλουρονικό Οξύ & Κολλαγόνο 50ml",
+"price": 21.99
+}
+},
+"1971475": {
+"hash": "21a31e690b",
+"file": "cards/1971475-21a31e690b.jpg",
+"concept": "C5",
+"family": "korean",
+"share": 0.587,
+"qc": true,
+"built": "2026-11-29T17:55:21",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/10/celimax-ji-woo-gae-cica-bha-blemish-toner-pad-60tmch-main.webp",
+"name": "Celimax Ji Woo Gae Cica BHA Blemish Toner Pads Προσώπου για Ατέλειες & Ακμή 60τμχ",
+"price": 15.99
+}
+},
+"1971107": {
+"hash": "26576c1c92",
+"file": "cards/1971107-26576c1c92.jpg",
+"concept": "C5",
+"family": "baby",
+"share": 0.414,
+"qc": true,
+"built": "2026-11-29T17:55:21",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/11/baby-clementoni-colour-fishing-vrefiko-paixnidi-main.webp",
+"name": "Baby Clementoni Βρεφικό Παιχνίδι Colour Fishing για 12+ Μηνών",
+"price": 10.99
+}
 }
 }
