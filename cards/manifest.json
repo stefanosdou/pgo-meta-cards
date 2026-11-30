@@ -25758,5 +25758,19 @@
 "name": "Baby Clementoni Βρεφικό Παιχνίδι Colour Fishing για 12+ Μηνών",
 "price": 10.99
 }
+},
+"1378413": {
+"hash": "b628f01fd5",
+"file": "cards/1378413-b628f01fd5.jpg",
+"concept": "C5",
+"family": "baby",
+"share": 0.492,
+"qc": true,
+"built": "2026-11-30T07:58:33",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2022/09/4001638098946.webp",
+"name": "Weleda Calendula Soap Σαπούνι Καλέντουλας για την Ευαίσθητη Επιδερμίδα, 100gr",
+"price": 4.95
+}
 }
 }
