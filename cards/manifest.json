@@ -25786,5 +25786,19 @@
 "name": "Laneige Lip Sleeping Mask Ex Berry Μάσκα Χειλιών Νυκτός, 20g",
 "price": 16.95
 }
+},
+"1857994": {
+"hash": "9bd2ffb20b",
+"file": "cards/1857994-9bd2ffb20b.jpg",
+"concept": "C5",
+"family": "korean",
+"share": 0.152,
+"qc": true,
+"built": "2026-11-30T14:37:16",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/09/medicube-deep-lifting-peptide-eye-cream-30ml-main.webp",
+"name": "Medicube Deep Lifting Peptide Ενυδατική & Συσφικτική Κρέμα Ματιών κατά των Μαύρων Κύκλων 30ml",
+"price": 16.99
+}
 }
 }
