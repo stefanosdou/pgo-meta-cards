@@ -99,12 +99,12 @@
  },
  "home": {
   "label": "Σπίτι & Απορρυπαντικά",
-  "n": 214,
+  "n": 213,
   "facts": {
-   "brand": 212,
+   "brand": 211,
    "volume": 120,
    "pieces": 52,
-   "washes": 49,
+   "washes": 48,
    "dims": 10,
    "multi": 4
   }
