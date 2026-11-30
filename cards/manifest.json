@@ -25772,5 +25772,19 @@
 "name": "Weleda Calendula Soap Σαπούνι Καλέντουλας για την Ευαίσθητη Επιδερμίδα, 100gr",
 "price": 4.95
 }
+},
+"1759753": {
+"hash": "3e334e28d5",
+"file": "cards/1759753-3e334e28d5.jpg",
+"concept": "C5",
+"family": "korean",
+"share": 0.294,
+"qc": true,
+"built": "2026-11-30T13:33:20",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/09/laneige-lip-sleeping-mask-berry-main.webp",
+"name": "Laneige Lip Sleeping Mask Ex Berry Μάσκα Χειλιών Νυκτός, 20g",
+"price": 16.95
+}
 }
 }
