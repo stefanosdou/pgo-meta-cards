@@ -10,12 +10,12 @@
  },
  "korean": {
   "label": "Korean Beauty",
-  "n": 194,
+  "n": 193,
   "facts": {
-   "brand": 193,
+   "brand": 192,
    "type": 186,
    "volume": 156,
-   "ingredient": 121,
+   "ingredient": 120,
    "pieces": 26,
    "spf": 13
   }
@@ -37,15 +37,15 @@
  },
  "incontinence": {
   "label": "Ακράτεια",
-  "n": 117,
+  "n": 115,
   "facts": {
-   "pieces": 112,
-   "unit_price": 109,
-   "brand": 108,
-   "size": 76,
+   "pieces": 110,
+   "unit_price": 107,
+   "brand": 106,
+   "size": 74,
    "absorb": 72,
-   "line": 44,
-   "pack": 32,
+   "line": 42,
+   "pack": 31,
    "dims": 18,
    "multi": 18,
    "size_no": 14,
@@ -99,13 +99,13 @@
  },
  "home": {
   "label": "Σπίτι & Απορρυπαντικά",
-  "n": 213,
+  "n": 212,
   "facts": {
-   "brand": 211,
+   "brand": 210,
    "volume": 120,
-   "pieces": 52,
+   "pieces": 51,
    "washes": 48,
-   "dims": 10,
+   "dims": 9,
    "multi": 4
   }
  },
