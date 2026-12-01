@@ -25800,5 +25800,19 @@
 "name": "Medicube Deep Lifting Peptide Ενυδατική & Συσφικτική Κρέμα Ματιών κατά των Μαύρων Κύκλων 30ml",
 "price": 16.99
 }
+},
+"1952006": {
+"hash": "d3bc5d603d",
+"file": "cards/1952006-d3bc5d603d.jpg",
+"concept": "C5",
+"family": "vitamins",
+"share": 0.232,
+"qc": true,
+"built": "2026-12-01T06:30:08",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/10/now-foods-iron-complex-me-vitamini-c-100-tampletes-main-6556.webp",
+"name": "Now Foods Iron Complex με Βιταμίνη C 100 ταμπλέτες",
+"price": 13.5
+}
 }
 }

@@ -54,11 +54,11 @@
  },
  "vitamins": {
   "label": "Βιταμίνες & Συμπληρώματα",
-  "n": 195,
+  "n": 196,
   "facts": {
-   "brand": 194,
-   "need": 189,
-   "count": 166,
+   "brand": 195,
+   "need": 190,
+   "count": 167,
    "dose": 95,
    "volume": 11,
    "multi": 5,
