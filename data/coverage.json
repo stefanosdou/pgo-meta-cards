@@ -10,11 +10,11 @@
  },
  "korean": {
   "label": "Korean Beauty",
-  "n": 194,
+  "n": 195,
   "facts": {
-   "brand": 193,
-   "type": 187,
-   "volume": 156,
+   "brand": 194,
+   "type": 188,
+   "volume": 157,
    "ingredient": 122,
    "pieces": 27,
    "spf": 13
@@ -22,16 +22,16 @@
  },
  "diapers": {
   "label": "Παιδικές πάνες",
-  "n": 343,
+  "n": 337,
   "facts": {
-   "kg": 334,
-   "brand": 332,
-   "size_no": 332,
-   "pieces": 312,
-   "unit_price": 312,
-   "line": 306,
-   "pack": 231,
-   "multi": 40,
+   "kg": 328,
+   "brand": 326,
+   "size_no": 326,
+   "pieces": 306,
+   "unit_price": 306,
+   "line": 300,
+   "pack": 228,
+   "multi": 38,
    "dims": 2
   }
  },
@@ -54,12 +54,12 @@
  },
  "vitamins": {
   "label": "Βιταμίνες & Συμπληρώματα",
-  "n": 196,
+  "n": 194,
   "facts": {
-   "brand": 195,
-   "need": 190,
-   "count": 167,
-   "dose": 95,
+   "brand": 193,
+   "need": 188,
+   "count": 165,
+   "dose": 93,
    "volume": 11,
    "multi": 5,
    "pieces": 5
