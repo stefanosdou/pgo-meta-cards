@@ -1,9 +1,9 @@
 {
  "sex": {
   "label": "Sex (προφυλακτικά, λιπαντικά)",
-  "n": 60,
+  "n": 59,
   "facts": {
-   "brand": 59,
+   "brand": 58,
    "volume": 22,
    "pieces": 14
   }
@@ -99,13 +99,13 @@
  },
  "home": {
   "label": "Σπίτι & Απορρυπαντικά",
-  "n": 212,
+  "n": 211,
   "facts": {
-   "brand": 210,
+   "brand": 209,
    "volume": 120,
-   "pieces": 51,
+   "pieces": 50,
    "washes": 48,
-   "dims": 9,
+   "dims": 8,
    "multi": 4
   }
  },
