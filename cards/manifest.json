@@ -25814,5 +25814,19 @@
 "name": "Now Foods Iron Complex με Βιταμίνη C 100 ταμπλέτες",
 "price": 13.5
 }
+},
+"1711179": {
+"hash": "d07c4a33cd",
+"file": "cards/1711179-d07c4a33cd.jpg",
+"concept": "C5",
+"family": "incontinence",
+"share": 0.449,
+"qc": true,
+"built": "2026-12-01T10:34:12",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2025/04/monthly-pack-60-fotor-20250428221421.png",
+"name": "Sudocrem Καταπραϋντική Κρέμα Αλλαγής Πάνας με Αντιερεθιστικούς Παράγοντες, 400 gr",
+"price": 18.69
+}
 }
 }

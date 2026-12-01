@@ -1,11 +1,11 @@
 {
  "sex": {
   "label": "Sex (προφυλακτικά, λιπαντικά)",
-  "n": 59,
+  "n": 58,
   "facts": {
-   "brand": 58,
+   "brand": 57,
    "volume": 22,
-   "pieces": 14
+   "pieces": 13
   }
  },
  "korean": {
@@ -37,11 +37,11 @@
  },
  "incontinence": {
   "label": "Ακράτεια",
-  "n": 115,
+  "n": 116,
   "facts": {
    "pieces": 110,
+   "brand": 107,
    "unit_price": 107,
-   "brand": 106,
    "size": 74,
    "absorb": 72,
    "line": 42,
