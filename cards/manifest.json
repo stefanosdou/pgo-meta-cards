@@ -25828,5 +25828,19 @@
 "name": "Sudocrem Καταπραϋντική Κρέμα Αλλαγής Πάνας με Αντιερεθιστικούς Παράγοντες, 400 gr",
 "price": 18.69
 }
+},
+"1752625": {
+"hash": "c9d7889424",
+"file": "cards/1752625-c9d7889424.jpg",
+"concept": "C5",
+"family": "korean",
+"share": 0.527,
+"qc": true,
+"built": "2026-12-01T13:31:14",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/09/cosrx-advanced-snail-hydrogel-eye-patch-main-2.webp",
+"name": "Cosrx Advanced Snail Μάσκα Ματιών για Λάμψη / Αντιγήρανση 60τμχ",
+"price": 21.99
+}
 }
 }
