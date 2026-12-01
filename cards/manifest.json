@@ -25842,5 +25842,19 @@
 "name": "Cosrx Advanced Snail Μάσκα Ματιών για Λάμψη / Αντιγήρανση 60τμχ",
 "price": 21.99
 }
+},
+"1002620": {
+"hash": "e49421c79b",
+"file": "cards/1002620-e49421c79b.jpg",
+"concept": "C5",
+"family": "home",
+"share": 0.458,
+"qc": true,
+"built": "2026-12-01T17:21:39",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2021/05/5029053585789_1_1_6B78F8C68946595B40C34D3141520F05.jpg",
+"name": "Kleenex Χαρτί Υγείας Capitonne 18 Τεμάχια",
+"price": 10.95
+}
 }
 }
