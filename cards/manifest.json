@@ -26136,5 +26136,19 @@
 "name": "Wettex Classic No 1 Απορροφητικό Πετσετάκι 3τεμ",
 "price": 2.49
 }
+},
+"1831321": {
+"hash": "2171ac4da7",
+"file": "cards/1831321-2171ac4da7.jpg",
+"concept": "C5",
+"family": "cosmetics",
+"share": 0.251,
+"qc": true,
+"built": "2026-12-02T10:20:08",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/09/Lattafa-Khamrah-Qahwa-Eau-de-Parfum-Unisex-Άρωμα-με-Αραβικό-Καφέ-Κάρδαμο-Βανίλια-100ml.webp",
+"name": "Lattafa Khamrah Qahwa Eau de Parfum Unisex Άρωμα με Αραβικό Καφέ, Κάρδαμο & Βανίλια 100ml",
+"price": 26.75
+}
 }
 }
