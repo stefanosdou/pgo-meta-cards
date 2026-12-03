@@ -26150,5 +26150,33 @@
 "name": "Lattafa Khamrah Qahwa Eau de Parfum Unisex Άρωμα με Αραβικό Καφέ, Κάρδαμο & Βανίλια 100ml",
 "price": 26.75
 }
+},
+"1947786": {
+"hash": "c07e0f2e2d",
+"file": "cards/1947786-c07e0f2e2d.jpg",
+"concept": "C5",
+"family": "cosmetics",
+"share": 0.224,
+"qc": true,
+"built": "2026-12-03T07:58:05",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/09/liposan-vanilla-buttercream-lip-balm-main-1947786.webp",
+"name": "Liposan Vanilla Buttercream Lip Balm με Άρωμα Βανίλια 4.8gr",
+"price": 1.95
+}
+},
+"1846347": {
+"hash": "c8814d3786",
+"file": "cards/1846347-c8814d3786.jpg",
+"concept": "C5",
+"family": "baby",
+"share": 0.224,
+"qc": true,
+"built": "2026-12-03T07:58:06",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/01/Chicco-Baby-Moments-Κρέμα-Αλλαγής-Πάνας-100ml-600x600-1.webp",
+"name": "Chicco Baby Moments Πάστα Αλλαγής Πάνας Protective 100ml",
+"price": 5.98
+}
 }
 }
