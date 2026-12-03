@@ -26178,5 +26178,19 @@
 "name": "Chicco Baby Moments Πάστα Αλλαγής Πάνας Protective 100ml",
 "price": 5.98
 }
+},
+"1972066": {
+"hash": "45fc7af248",
+"file": "cards/1972066-45fc7af248.jpg",
+"concept": "C5",
+"family": "oral",
+"share": 0.355,
+"qc": true,
+"built": "2026-12-03T16:25:07",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/11/oral-b-io-series-3-clean-gum-care-magnetic-pink-main.webp",
+"name": "Oral-B iO Series 3 Clean & Gum Care Ηλεκτρική Οδοντόβουρτσα με Χρονοδιακόπτη, Αισθητήρα Πίεσης & Θήκη Ταξιδίου Magnetic Pink",
+"price": 64.99
+}
 }
 }
