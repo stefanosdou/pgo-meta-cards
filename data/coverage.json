@@ -22,16 +22,16 @@
  },
  "diapers": {
   "label": "Παιδικές πάνες",
-  "n": 326,
+  "n": 327,
   "facts": {
-   "kg": 317,
-   "brand": 315,
-   "size_no": 315,
-   "pieces": 295,
-   "unit_price": 295,
-   "line": 289,
+   "kg": 318,
+   "brand": 316,
+   "size_no": 316,
+   "pieces": 296,
+   "unit_price": 296,
+   "line": 290,
    "pack": 223,
-   "multi": 34,
+   "multi": 35,
    "dims": 2
   }
  },
@@ -99,11 +99,11 @@
  },
  "home": {
   "label": "Σπίτι & Απορρυπαντικά",
-  "n": 228,
+  "n": 229,
   "facts": {
-   "brand": 226,
+   "brand": 227,
    "volume": 121,
-   "pieces": 54,
+   "pieces": 55,
    "washes": 47,
    "dims": 8,
    "multi": 5
