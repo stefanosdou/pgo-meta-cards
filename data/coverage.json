@@ -10,12 +10,12 @@
  },
  "korean": {
   "label": "Korean Beauty",
-  "n": 196,
+  "n": 197,
   "facts": {
-   "brand": 195,
+   "brand": 196,
    "type": 189,
    "volume": 158,
-   "ingredient": 124,
+   "ingredient": 125,
    "pieces": 27,
    "spf": 14
   }
@@ -99,12 +99,12 @@
  },
  "home": {
   "label": "Σπίτι & Απορρυπαντικά",
-  "n": 229,
+  "n": 228,
   "facts": {
-   "brand": 226,
+   "brand": 225,
    "volume": 122,
    "pieces": 55,
-   "washes": 48,
+   "washes": 47,
    "dims": 8,
    "multi": 5
   }
