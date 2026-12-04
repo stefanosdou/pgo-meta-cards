@@ -99,22 +99,22 @@
  },
  "home": {
   "label": "Σπίτι & Απορρυπαντικά",
-  "n": 227,
+  "n": 226,
   "facts": {
-   "brand": 224,
+   "brand": 223,
    "volume": 122,
-   "pieces": 54,
+   "pieces": 53,
    "washes": 46,
-   "dims": 8,
+   "dims": 7,
    "multi": 4
   }
  },
  "baby": {
   "label": "Βρεφικά, φροντίδα & παιχνίδια",
-  "n": 321,
+  "n": 322,
   "facts": {
-   "brand": 283,
-   "volume": 120,
+   "brand": 284,
+   "volume": 121,
    "age": 76,
    "pieces": 57,
    "multi": 5
