@@ -77,11 +77,11 @@
  },
  "oral": {
   "label": "Στοματική υγιεινή",
-  "n": 99,
+  "n": 100,
   "facts": {
-   "brand": 98,
+   "brand": 99,
    "volume": 33,
-   "pieces": 27
+   "pieces": 28
   }
  },
  "cosmetics": {
@@ -99,14 +99,14 @@
  },
  "home": {
   "label": "Σπίτι & Απορρυπαντικά",
-  "n": 228,
+  "n": 227,
   "facts": {
-   "brand": 225,
+   "brand": 224,
    "volume": 122,
-   "pieces": 55,
-   "washes": 47,
+   "pieces": 54,
+   "washes": 46,
    "dims": 8,
-   "multi": 5
+   "multi": 4
   }
  },
  "baby": {

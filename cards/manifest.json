@@ -26206,5 +26206,19 @@
 "name": "Αρκάδι Baby Υγρό Απορυπαντικό Ρούχων με σαπούνι (1.58lt) 26μεζ",
 "price": 6.95
 }
+},
+"1723197": {
+"hash": "049c41c6d1",
+"file": "cards/1723197-049c41c6d1.jpg",
+"concept": "C5",
+"family": "oral",
+"share": 0.356,
+"qc": true,
+"built": "2026-12-04T11:13:44",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2025/05/oral-b-pro-vitality-electric-toothbrush-box.webp",
+"name": "Oral B vitality μαυρη 1τμχ",
+"price": 19.99
+}
 }
 }
