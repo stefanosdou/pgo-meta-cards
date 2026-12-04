@@ -54,11 +54,11 @@
  },
  "vitamins": {
   "label": "Βιταμίνες & Συμπληρώματα",
-  "n": 194,
+  "n": 193,
   "facts": {
-   "brand": 193,
-   "need": 188,
-   "count": 165,
+   "brand": 192,
+   "need": 187,
+   "count": 164,
    "dose": 93,
    "volume": 11,
    "multi": 5,
@@ -86,11 +86,11 @@
  },
  "cosmetics": {
   "label": "Καλλυντικά & Περιποίηση",
-  "n": 242,
+  "n": 243,
   "facts": {
-   "brand": 238,
-   "volume": 221,
-   "type": 194,
+   "brand": 239,
+   "volume": 222,
+   "type": 195,
    "ingredient": 29,
    "spf": 17,
    "pieces": 12,
