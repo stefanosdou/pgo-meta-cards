@@ -26192,5 +26192,19 @@
 "name": "Oral-B iO Series 3 Clean & Gum Care Ηλεκτρική Οδοντόβουρτσα με Χρονοδιακόπτη, Αισθητήρα Πίεσης & Θήκη Ταξιδίου Magnetic Pink",
 "price": 64.99
 }
+},
+"910579": {
+"hash": "f957bccc93",
+"file": "cards/910579-f957bccc93.jpg",
+"concept": "C5",
+"family": "home",
+"share": 0.223,
+"qc": true,
+"built": "2026-12-04T09:20:58",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2019/08/BABY.png",
+"name": "Αρκάδι Baby Υγρό Απορυπαντικό Ρούχων με σαπούνι (1.58lt) 26μεζ",
+"price": 6.95
+}
 }
 }
