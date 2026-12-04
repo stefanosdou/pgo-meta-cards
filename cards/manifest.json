@@ -26220,5 +26220,19 @@
 "name": "Oral B vitality μαυρη 1τμχ",
 "price": 19.99
 }
+},
+"1880657": {
+"hash": "62c63be663",
+"file": "cards/1880657-62c63be663.jpg",
+"concept": "C5",
+"family": "wipes",
+"share": 0.583,
+"qc": true,
+"built": "2026-12-04T14:02:49",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/04/06d7be1a-02cd-4c93-892e-52b28dbacf99-2.png",
+"name": "PIUMA LADY BABY ACQUA (υποαλλεργικά) 99% νερο Monthly Pack 72 τμχ x 24 πακ ( 1728 τμχ)",
+"price": 19.99
+}
 }
 }
