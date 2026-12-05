@@ -26234,5 +26234,19 @@
 "name": "PIUMA LADY BABY ACQUA (υποαλλεργικά) 99% νερο Monthly Pack 72 τμχ x 24 πακ ( 1728 τμχ)",
 "price": 19.99
 }
+},
+"1760218": {
+"hash": "e0e3197556",
+"file": "cards/1760218-e0e3197556.jpg",
+"concept": "C5",
+"family": "baby",
+"share": 0.141,
+"qc": true,
+"built": "2026-12-05T07:55:36",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2025/06/4001638096669.jpg",
+"name": "Weleda Baby Derma White Mallow Face Cream Κρέμα Προσώπου με Μολόχα, 50ml",
+"price": 12.95
+}
 }
 }
