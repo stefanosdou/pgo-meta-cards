@@ -4129,20 +4129,6 @@
 "price": 20.94
 }
 },
-"1823371": {
-"hash": "2ea72289a6",
-"file": "cards/1823371-2ea72289a6.jpg",
-"concept": "C5",
-"family": "korean",
-"share": 0.109,
-"qc": true,
-"built": "2026-11-25T16:11:06",
-"from": {
-"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/09/shiseido-fino-premium-touch-shampoo-550ml-main.webp",
-"name": "Shiseido Σαμπουάν για Ξηρά Μαλλιά Μαλλιά 550ml",
-"price": 17.99
-}
-},
 "1824540": {
 "hash": "65aef12fe7",
 "file": "cards/1824540-65aef12fe7.jpg",
@@ -26247,6 +26233,20 @@
 "image": "https://www.panesgiaolous.gr/wp-content/uploads/2025/06/4001638096669.jpg",
 "name": "Weleda Baby Derma White Mallow Face Cream Κρέμα Προσώπου με Μολόχα, 50ml",
 "price": 12.95
+}
+},
+"1823371": {
+"hash": "8ab846d58d",
+"file": "cards/1823371-8ab846d58d.jpg",
+"concept": "C5",
+"family": "korean",
+"share": 0.154,
+"qc": true,
+"built": "2026-12-06T10:14:34",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/12/shiseido-fino-premium-touch-shampoo-550ml-main-v2.webp",
+"name": "Shiseido Σαμπουάν για Ξηρά Μαλλιά Μαλλιά 550ml",
+"price": 17.99
 }
 }
 }
