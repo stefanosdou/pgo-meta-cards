@@ -22,31 +22,31 @@
  },
  "diapers": {
   "label": "Παιδικές πάνες",
-  "n": 337,
+  "n": 329,
   "facts": {
-   "kg": 330,
-   "size_no": 328,
-   "brand": 326,
-   "pieces": 306,
-   "unit_price": 306,
-   "line": 300,
-   "pack": 228,
+   "kg": 322,
+   "size_no": 320,
+   "brand": 318,
+   "pieces": 299,
+   "unit_price": 299,
+   "line": 292,
+   "pack": 222,
    "multi": 39
   }
  },
  "incontinence": {
   "label": "Ακράτεια",
-  "n": 111,
+  "n": 108,
   "facts": {
-   "pieces": 105,
-   "brand": 102,
-   "unit_price": 102,
+   "pieces": 102,
+   "brand": 99,
+   "unit_price": 99,
    "size": 72,
-   "absorb": 69,
-   "line": 41,
+   "absorb": 67,
+   "line": 40,
    "pack": 29,
-   "dims": 18,
    "multi": 17,
+   "dims": 15,
    "size_no": 13,
    "kg": 1
   }
@@ -85,11 +85,11 @@
  },
  "cosmetics": {
   "label": "Καλλυντικά & Περιποίηση",
-  "n": 242,
+  "n": 241,
   "facts": {
-   "brand": 238,
-   "volume": 221,
-   "type": 195,
+   "brand": 237,
+   "volume": 220,
+   "type": 194,
    "ingredient": 29,
    "spf": 17,
    "pieces": 12,
