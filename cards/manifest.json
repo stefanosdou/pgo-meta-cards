@@ -26248,5 +26248,61 @@
 "name": "Shiseido Σαμπουάν για Ξηρά Μαλλιά Μαλλιά 550ml",
 "price": 17.99
 }
+},
+"1650271": {
+"hash": "04c2545637",
+"file": "cards/1650271-04c2545637.jpg",
+"concept": "C5",
+"family": "incontinence",
+"share": 0.638,
+"qc": true,
+"built": "2026-12-07T17:15:50",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2025/01/1-5.png",
+"name": "Care stores πανα βρακακι ακρατειας Large 100-140cm 30 τμχ",
+"price": 14.95
+}
+},
+"1650270": {
+"hash": "1c5f242802",
+"file": "cards/1650270-1c5f242802.jpg",
+"concept": "C5",
+"family": "incontinence",
+"share": 0.631,
+"qc": true,
+"built": "2026-12-07T17:15:50",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2025/01/1-4.png",
+"name": "Care stores πανα βρακακι ακρατειας pack XLarge 120-160cm 30 τμχ",
+"price": 15.95
+}
+},
+"1649017": {
+"hash": "f93f769e23",
+"file": "cards/1649017-f93f769e23.jpg",
+"concept": "C5",
+"family": "incontinence",
+"share": 0.606,
+"qc": true,
+"built": "2026-12-07T17:15:50",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2025/01/dc48cb8e-d983-471c-845c-e8f89fe2c392-2.png",
+"name": "Care stores πανα βρακακι ακρατειας monthly pack XLarge 120-160cm 90 τμχ",
+"price": 42.99
+}
+},
+"1649016": {
+"hash": "9044e6f5c1",
+"file": "cards/1649016-9044e6f5c1.jpg",
+"concept": "C5",
+"family": "incontinence",
+"share": 0.611,
+"qc": true,
+"built": "2026-12-07T17:15:50",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2025/01/daedf3d8-e097-4d5b-bd37-a35122114aed-2.png",
+"name": "Care stores πανα βρακακι ακρατειας monthly pack Large 100-140cm 90 τμχ",
+"price": 37.99
+}
 }
 }
