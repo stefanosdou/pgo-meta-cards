@@ -36,14 +36,14 @@
  },
  "incontinence": {
   "label": "Ακράτεια",
-  "n": 107,
+  "n": 106,
   "facts": {
-   "pieces": 101,
+   "pieces": 100,
    "brand": 98,
-   "unit_price": 98,
-   "size": 71,
-   "absorb": 66,
-   "line": 39,
+   "unit_price": 97,
+   "size": 70,
+   "absorb": 65,
+   "line": 38,
    "pack": 29,
    "multi": 17,
    "dims": 15,
@@ -98,11 +98,11 @@
  },
  "home": {
   "label": "Σπίτι & Απορρυπαντικά",
-  "n": 223,
+  "n": 222,
   "facts": {
-   "brand": 220,
+   "brand": 219,
    "volume": 119,
-   "pieces": 53,
+   "pieces": 52,
    "washes": 46,
    "dims": 7,
    "multi": 4
