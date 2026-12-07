@@ -10,55 +10,55 @@
  },
  "korean": {
   "label": "Korean Beauty",
-  "n": 196,
+  "n": 197,
   "facts": {
-   "brand": 195,
-   "type": 188,
+   "brand": 196,
+   "type": 189,
    "volume": 158,
-   "ingredient": 124,
-   "pieces": 26,
+   "ingredient": 125,
+   "pieces": 27,
    "spf": 14
   }
  },
  "diapers": {
   "label": "Παιδικές πάνες",
-  "n": 340,
+  "n": 337,
   "facts": {
-   "kg": 333,
-   "size_no": 331,
-   "brand": 329,
-   "pieces": 309,
-   "unit_price": 309,
-   "line": 303,
-   "pack": 230,
-   "multi": 40
+   "kg": 330,
+   "size_no": 328,
+   "brand": 326,
+   "pieces": 306,
+   "unit_price": 306,
+   "line": 300,
+   "pack": 228,
+   "multi": 39
   }
  },
  "incontinence": {
   "label": "Ακράτεια",
-  "n": 113,
+  "n": 111,
   "facts": {
-   "pieces": 107,
-   "brand": 104,
-   "unit_price": 104,
-   "size": 74,
+   "pieces": 105,
+   "brand": 102,
+   "unit_price": 102,
+   "size": 72,
    "absorb": 69,
-   "line": 43,
+   "line": 41,
    "pack": 29,
    "dims": 18,
    "multi": 17,
-   "size_no": 15,
+   "size_no": 13,
    "kg": 1
   }
  },
  "vitamins": {
   "label": "Βιταμίνες & Συμπληρώματα",
-  "n": 194,
+  "n": 196,
   "facts": {
-   "brand": 193,
-   "need": 188,
-   "count": 165,
-   "dose": 93,
+   "brand": 195,
+   "need": 190,
+   "count": 167,
+   "dose": 95,
    "volume": 11,
    "multi": 5,
    "pieces": 5
@@ -76,19 +76,19 @@
  },
  "oral": {
   "label": "Στοματική υγιεινή",
-  "n": 100,
+  "n": 101,
   "facts": {
-   "brand": 99,
-   "volume": 33,
+   "brand": 100,
+   "volume": 34,
    "pieces": 28
   }
  },
  "cosmetics": {
   "label": "Καλλυντικά & Περιποίηση",
-  "n": 241,
+  "n": 242,
   "facts": {
-   "brand": 237,
-   "volume": 220,
+   "brand": 238,
+   "volume": 221,
    "type": 195,
    "ingredient": 29,
    "spf": 17,
@@ -98,10 +98,10 @@
  },
  "home": {
   "label": "Σπίτι & Απορρυπαντικά",
-  "n": 224,
+  "n": 225,
   "facts": {
-   "brand": 221,
-   "volume": 120,
+   "brand": 222,
+   "volume": 121,
    "pieces": 53,
    "washes": 46,
    "dims": 7,
@@ -110,10 +110,10 @@
  },
  "baby": {
   "label": "Βρεφικά, φροντίδα & παιχνίδια",
-  "n": 322,
+  "n": 323,
   "facts": {
-   "brand": 284,
-   "volume": 122,
+   "brand": 285,
+   "volume": 123,
    "age": 76,
    "pieces": 57,
    "multi": 5
