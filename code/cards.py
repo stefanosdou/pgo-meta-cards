@@ -12,6 +12,8 @@ Concepts
   C4  value: price per piece (diapers, incontinence, wipes). Needs the hourly rebuild.
   C5  store USPs: chips + shipping line of the store
   C6  colour panel: product cut out on the brand panel, name on an orange band
+  X1  Christmas 2026 "night": the C5 layout on the dark brand brown, gold keyline, new-year charms.
+      Two picture layers in assets/ (x1-under.png, x1-over.png), drawn once, pasted here.
 
 Usage (single card, for a quick look):
   python -I code/cards.py <product_id> <concept> out.jpg
@@ -23,7 +25,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(ROOT, "client.config.json"), encoding="utf-8"))
 B = CFG["brand"]
 W = H = 1080
-CONCEPTS = ["K0", "C1", "C2", "C3", "C4", "C5", "C6"]
+CONCEPTS = ["K0", "C1", "C2", "C3", "C4", "C5", "C6", "X1"]
+SEASONAL = {"X1": "x1-1"}   # art version of a seasonal concept: change it when its layers are redrawn
+QC_AS = {"X1": "C5"}        # the QC number of these concepts is measured on the plain card (see build.py)
 
 
 def rgb(h):
@@ -382,7 +386,39 @@ def c6(p, src):
     return im
 
 
-RENDER = {"K0": k0, "C1": c1, "C2": c2, "C3": c3, "C4": c4, "C5": c5, "C6": c6}
+_layers = {}
+
+
+def layer(name):
+    if name not in _layers:
+        _layers[name] = Image.open(os.path.join(ROOT, "assets", name + ".png")).convert("RGBA")
+    return _layers[name]
+
+
+def x1(p, src):
+    # Christmas 2026, chosen 2026-12-07. Same layout and copy as C5; only the dress changes.
+    im = layer("x1-under").copy()
+    place(im, trim(src), (32, 32, W - 32, 770), pad=48)   # a little more air, the charms hang top right
+    h = chips(im, chip_texts(p), 792, 54, on_dark=True)
+    name, size = short_name(p), 46
+    d = ImageDraw.Draw(im)
+    if h:
+        while size > 38 and d.textlength(name, font=font("bold", size)) > W - 140:
+            size -= 2
+    title(im, name, 792 + (h + 14 if h else 10), size, lines=1 if h else 2, fill=CREAM, maxw=W - 140)
+    im.alpha_composite(gradient((W, 104), ORANGE1, ORANGE2, 0), (0, H - 104))
+    d = ImageDraw.Draw(im)
+    f = font("bold", 46)
+    line = "  ·  ".join(CFG["store_usps"][:2])
+    while d.textlength(line, font=f) > W - 200:
+        f = font("bold", f.size - 1)
+    bb = f.getbbox(line)
+    d.text(((W - d.textlength(line, font=f)) / 2, H - 52 - (bb[3] + bb[1]) / 2), line, font=f, fill=WHITE)
+    im.alpha_composite(layer("x1-over"))
+    return im
+
+
+RENDER = {"K0": k0, "C1": c1, "C2": c2, "C3": c3, "C4": c4, "C5": c5, "C6": c6, "X1": x1}
 
 
 def render(p, concept, src=None):
@@ -392,7 +428,10 @@ def render(p, concept, src=None):
 
 def input_hash(p, concept):
     """File name hash: changes when photo, title, shown facts or design version change."""
-    key = json.dumps([p["image"], p["name"], p["facts"], concept, CFG["design_version"], CFG["store_usps"] if concept == "C5" else None], ensure_ascii=False, sort_keys=True)
+    key = [p["image"], p["name"], p["facts"], concept, CFG["design_version"], CFG["store_usps"] if concept in ("C5", "X1") else None]
+    if concept in SEASONAL:
+        key.append(SEASONAL[concept])
+    key = json.dumps(key, ensure_ascii=False, sort_keys=True)
     return hashlib.sha1(key.encode()).hexdigest()[:10]
 
 

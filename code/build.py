@@ -8,6 +8,8 @@ Hourly build: render missing cards, check them, write the supplementary feed.
 
 Safety rules:
   - match check: a product whose photo, title or facts changed leaves the CSV until its new card exists
+  - template switch: when only the concept changes (switches/concepts.json), the old card still matches the
+    product, so it stays live until the new card exists. No product falls back to the site photo in between.
   - QC: a card where the product covers too little of the tile is never published
   - rollout: only the first supp_count.txt ids of supp_order.txt are in the CSV
   - test: ids in switches/holdout.txt keep the site photo (control half)
@@ -136,10 +138,11 @@ def main():
         m = manifest.get(pid)
         if m and m["hash"] == h:
             continue
-        if m:
+        if m and m["hash"] != cards.input_hash(p, m["concept"]):
             stale += 1          # match check failed: the old card must not be served any more
             if not a.dry:
                 manifest.pop(pid)
+        # else: only the concept changed. The old card is still right for this product and stays until replaced.
         todo.append((pid, concept, h))
     waiting = len(todo)
     todo = [] if a.dry else todo[:max(a.max_cards, 0)]
@@ -158,7 +161,9 @@ def main():
             p = eligible[pid]
             try:
                 im = cards.render(p, concept)
-                share = cards.product_share(im.crop((0, 32, 1080, 770)))
+                # seasonal concepts have a dark frame, so their QC number is taken from the plain card
+                qc_im = cards.render(p, cards.QC_AS[concept]) if concept in cards.QC_AS else im
+                share = cards.product_share(qc_im.crop((0, 32, 1080, 770)))
                 fn = f"cards/{pid}-{h}.jpg"
                 im.save(os.path.join(ROOT, fn), quality=88, optimize=True)
                 manifest[pid] = {"hash": h, "file": fn, "concept": concept, "family": p["family"], "share": round(share, 3),
@@ -188,7 +193,7 @@ def main():
         for pid in live_ids:
             p, m = eligible[pid], manifest.get(pid)
             concept = concept_for(p["family"])
-            if not (m and concept and m["qc"] and m["hash"] == cards.input_hash(p, concept)):
+            if not (m and concept and m["qc"] and m["hash"] == cards.input_hash(p, m["concept"])):
                 continue
             row = {"id": pid, "image_link": f"{base}/{m['file']}"}
             if CFG.get("enrich_catalog_fields"):
