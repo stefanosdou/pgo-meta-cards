@@ -66,12 +66,12 @@
  },
  "wipes": {
   "label": "Μωρομάντηλα",
-  "n": 48,
+  "n": 49,
   "facts": {
-   "pieces": 48,
-   "unit_price": 48,
-   "brand": 45,
-   "multi": 25
+   "pieces": 49,
+   "unit_price": 49,
+   "brand": 46,
+   "multi": 26
   }
  },
  "oral": {
@@ -110,12 +110,12 @@
  },
  "baby": {
   "label": "Βρεφικά, φροντίδα & παιχνίδια",
-  "n": 320,
+  "n": 315,
   "facts": {
-   "brand": 282,
+   "brand": 277,
    "volume": 120,
    "age": 76,
-   "pieces": 58,
+   "pieces": 57,
    "multi": 5
   }
  },
