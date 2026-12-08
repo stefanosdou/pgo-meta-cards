@@ -176,6 +176,36 @@ def main():
                 failed += 1
                 print("render failed", pid, e)
 
+    # Second image (optional): switches/second.json = {"concept": "X1", "tag": "xmas-night", "ids": [...] or "all"}.
+    # The product keeps its main card as image_link and gets one more image with a tag. Only ad creatives that
+    # ask for that tag (preferred_image_tags) show it, so two campaigns can show two cards for the same product.
+    sec_path = os.path.join(ROOT, "switches", "second.json")
+    second = json.load(open(sec_path, encoding="utf-8")) if os.path.exists(sec_path) else None
+    sec_man_path = os.path.join(ROOT, "cards", "second.json")
+    sec_man = json.load(open(sec_man_path, encoding="utf-8")) if os.path.exists(sec_man_path) else {}
+    sec_waiting = sec_rendered = 0
+    if second:
+        want = list(eligible) if second.get("ids") == "all" else [str(i) for i in second.get("ids", [])]
+        sec_todo = []
+        for pid in want:
+            if pid not in eligible or pid in holdout:
+                continue
+            h = cards.input_hash(eligible[pid], second["concept"])
+            if sec_man.get(pid, {}).get("hash") != h:
+                sec_todo.append((pid, h))
+        sec_waiting = len(sec_todo)
+        sec_todo = [] if a.dry else sec_todo[:max(a.max_cards - rendered, 0)]
+        os.makedirs(os.path.join(ROOT, "cards", "second"), exist_ok=True)
+        for pid, h in sec_todo:
+            try:
+                fn = f"cards/second/{pid}-{h}.jpg"
+                cards.render(eligible[pid], second["concept"]).save(os.path.join(ROOT, fn), quality=88, optimize=True)
+                sec_man[pid] = {"hash": h, "file": fn, "concept": second["concept"]}
+                sec_rendered += 1
+            except Exception as e:
+                failed += 1
+                print("second card failed", pid, e)
+
     # Meta accepts only "update" uploads for a supplementary feed: a row that disappears from the CSV keeps
     # its last image (checked on the live catalog, 2026-11-25). So every product that ever got a card stays
     # in the CSV, and when it must go back to the store photo its row carries the store photo URL.
@@ -188,7 +218,7 @@ def main():
     if base and not paused and not a.dry and not hosting_ok(base, [manifest[i]["file"] for i in published if i in manifest]):
         print("SAFETY: card host not reachable, sending all products back to the store photo for this run")
         paused = True
-    rows, with_card = [], set()
+    rows, with_card, with_second = [], set(), 0
     if not paused:
         for pid in live_ids:
             p, m = eligible[pid], manifest.get(pid)
@@ -198,6 +228,10 @@ def main():
             row = {"id": pid, "image_link": f"{base}/{m['file']}"}
             if CFG.get("enrich_catalog_fields"):
                 row.update({"product_type": p["family_label"], "custom_label_0": p["family"], "brand": p["facts"].get("brand", "")})
+            s2 = sec_man.get(pid) if second else None
+            if s2 and s2["hash"] == cards.input_hash(p, s2["concept"]):
+                row.update({"image[0].url": f"{base}/{s2['file']}", "image[0].tag[0]": second["tag"]})
+                with_second += 1
             rows.append(row)
             with_card.add(pid)
             published[pid] = p["image"]
@@ -213,7 +247,8 @@ def main():
 
     print(f"eligible {len(eligible)} | cards ready {len(manifest)} | waiting for a card {waiting - rendered} | rendered now {rendered} | "
           f"changed on site {stale} | failed {failed} | rollout {count}" + (f" of target {target}" if target >= 0 else "") +
-          f" | in CSV {len(rows)} (cards {len(with_card)}, back to store photo {reverted}) | holdout {len(holdout)} | paused {paused}")
+          f" | in CSV {len(rows)} (cards {len(with_card)}, back to store photo {reverted}) | holdout {len(holdout)} | paused {paused}" +
+          (f" | second image {with_second} (waiting {sec_waiting - sec_rendered})" if second else ""))
     if a.dry:
         return
     if not base and rows:
@@ -221,6 +256,13 @@ def main():
     save_manifest()
     os.makedirs(os.path.join(ROOT, "feed"), exist_ok=True)
     fields = ["id", "image_link"] + (["product_type", "custom_label_0", "brand"] if CFG.get("enrich_catalog_fields") else [])
+    if second:
+        fields += ["image[0].url", "image[0].tag[0]"]
+        write_text("cards/second.json", json.dumps(sec_man, ensure_ascii=False, indent=0))
+        keep2 = {os.path.basename(m["file"]) for m in sec_man.values()}
+        for f in os.listdir(os.path.join(ROOT, "cards", "second")):
+            if f.endswith(".jpg") and f not in keep2:
+                os.remove(os.path.join(ROOT, "cards", "second", f))
     with open(os.path.join(ROOT, "feed", "supplementary.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=fields, lineterminator="\n")
         w.writeheader()
