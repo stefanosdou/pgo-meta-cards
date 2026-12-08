@@ -230,7 +230,9 @@ def main():
                 row.update({"product_type": p["family_label"], "custom_label_0": p["family"], "brand": p["facts"].get("brand", "")})
             s2 = sec_man.get(pid) if second else None
             if s2 and s2["hash"] == cards.input_hash(p, s2["concept"]):
-                row.update({"image[0].url": f"{base}/{s2['file']}", "image[0].tag[0]": second["tag"]})
+                # image[0] is what Meta shows as the main image, so it repeats the main card (checked 2026-12-08)
+                row.update({"image[0].url": row["image_link"], "image[1].url": f"{base}/{s2['file']}",
+                            "image[1].tag[0]": second["tag"]})
                 with_second += 1
             rows.append(row)
             with_card.add(pid)
@@ -257,7 +259,7 @@ def main():
     os.makedirs(os.path.join(ROOT, "feed"), exist_ok=True)
     fields = ["id", "image_link"] + (["product_type", "custom_label_0", "brand"] if CFG.get("enrich_catalog_fields") else [])
     if second:
-        fields += ["image[0].url", "image[0].tag[0]"]
+        fields += ["image[0].url", "image[1].url", "image[1].tag[0]"]
         write_text("cards/second.json", json.dumps(sec_man, ensure_ascii=False, indent=0))
         keep2 = {os.path.basename(m["file"]) for m in sec_man.values()}
         for f in os.listdir(os.path.join(ROOT, "cards", "second")):
