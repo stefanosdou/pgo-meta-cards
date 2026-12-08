@@ -66,12 +66,12 @@
  },
  "wipes": {
   "label": "Μωρομάντηλα",
-  "n": 49,
+  "n": 48,
   "facts": {
-   "pieces": 49,
-   "unit_price": 49,
-   "brand": 46,
-   "multi": 26
+   "pieces": 48,
+   "unit_price": 48,
+   "brand": 45,
+   "multi": 25
   }
  },
  "oral": {
@@ -85,10 +85,10 @@
  },
  "cosmetics": {
   "label": "Καλλυντικά & Περιποίηση",
-  "n": 238,
+  "n": 239,
   "facts": {
-   "brand": 234,
-   "volume": 218,
+   "brand": 235,
+   "volume": 219,
    "type": 194,
    "ingredient": 29,
    "spf": 17,
