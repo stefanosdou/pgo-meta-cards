@@ -176,30 +176,37 @@ def main():
                 failed += 1
                 print("render failed", pid, e)
 
-    # Second image (optional): switches/second.json = {"concept": "X1", "tag": "xmas-night", "ids": [...] or "all"}.
-    # The product keeps its main card as image_link and gets one more image with a tag. Only ad creatives that
-    # ask for that tag (preferred_image_tags) show it, so two campaigns can show two cards for the same product.
-    sec_path = os.path.join(ROOT, "switches", "second.json")
+    # Second catalog (optional): switches/catalog2.json = {"concept": "X1", "sets": {"label": [ids], ...}}.
+    # A product has one main image per catalog, so a second look for the same products lives in a second
+    # catalog with the same ids. feed/catalog2.csv is its complete feed; each set becomes a custom label column.
+    sec_path = os.path.join(ROOT, "switches", "catalog2.json")
     second = json.load(open(sec_path, encoding="utf-8")) if os.path.exists(sec_path) else None
     sec_man_path = os.path.join(ROOT, "cards", "second.json")
     sec_man = json.load(open(sec_man_path, encoding="utf-8")) if os.path.exists(sec_man_path) else {}
     sec_waiting = sec_rendered = 0
     if second:
-        want = list(eligible) if second.get("ids") == "all" else [str(i) for i in second.get("ids", [])]
+        sets = {k: {str(i) for i in v} for k, v in second["sets"].items()}
+        want = [i for i in eligible if any(i in v for v in sets.values()) and i not in holdout]
         sec_todo = []
         for pid in want:
-            if pid not in eligible or pid in holdout:
-                continue
             h = cards.input_hash(eligible[pid], second["concept"])
             if sec_man.get(pid, {}).get("hash") != h:
                 sec_todo.append((pid, h))
         sec_waiting = len(sec_todo)
         sec_todo = [] if a.dry else sec_todo[:max(a.max_cards - rendered, 0)]
         os.makedirs(os.path.join(ROOT, "cards", "second"), exist_ok=True)
+        if sec_todo:
+            def grab2(t):
+                try:
+                    cards.fetch_image(eligible[t[0]]["image"])
+                except Exception:
+                    pass
+            with ThreadPoolExecutor(DOWNLOAD_THREADS) as ex:
+                list(ex.map(grab2, sec_todo))
         for pid, h in sec_todo:
             try:
                 fn = f"cards/second/{pid}-{h}.jpg"
-                cards.render(eligible[pid], second["concept"]).save(os.path.join(ROOT, fn), quality=88, optimize=True)
+                cards.render(eligible[pid], second["concept"]).save(os.path.join(ROOT, fn), quality=82, optimize=True)
                 sec_man[pid] = {"hash": h, "file": fn, "concept": second["concept"]}
                 sec_rendered += 1
             except Exception as e:
@@ -218,7 +225,7 @@ def main():
     if base and not paused and not a.dry and not hosting_ok(base, [manifest[i]["file"] for i in published if i in manifest]):
         print("SAFETY: card host not reachable, sending all products back to the store photo for this run")
         paused = True
-    rows, with_card, with_second = [], set(), 0
+    rows, with_card = [], set()
     if not paused:
         for pid in live_ids:
             p, m = eligible[pid], manifest.get(pid)
@@ -228,12 +235,6 @@ def main():
             row = {"id": pid, "image_link": f"{base}/{m['file']}"}
             if CFG.get("enrich_catalog_fields"):
                 row.update({"product_type": p["family_label"], "custom_label_0": p["family"], "brand": p["facts"].get("brand", "")})
-            s2 = sec_man.get(pid) if second else None
-            if s2 and s2["hash"] == cards.input_hash(p, s2["concept"]):
-                # image[0] is what Meta shows as the main image, so it repeats the main card (checked 2026-12-08)
-                row.update({"image[0].url": row["image_link"], "image[1].url": f"{base}/{s2['file']}",
-                            "image[1].tag[0]": second["tag"]})
-                with_second += 1
             rows.append(row)
             with_card.add(pid)
             published[pid] = p["image"]
@@ -250,7 +251,7 @@ def main():
     print(f"eligible {len(eligible)} | cards ready {len(manifest)} | waiting for a card {waiting - rendered} | rendered now {rendered} | "
           f"changed on site {stale} | failed {failed} | rollout {count}" + (f" of target {target}" if target >= 0 else "") +
           f" | in CSV {len(rows)} (cards {len(with_card)}, back to store photo {reverted}) | holdout {len(holdout)} | paused {paused}" +
-          (f" | second image {with_second} (waiting {sec_waiting - sec_rendered})" if second else ""))
+          (f" | second catalog cards {len(sec_man)} (waiting {sec_waiting - sec_rendered})" if second else ""))
     if a.dry:
         return
     if not base and rows:
@@ -259,12 +260,27 @@ def main():
     os.makedirs(os.path.join(ROOT, "feed"), exist_ok=True)
     fields = ["id", "image_link"] + (["product_type", "custom_label_0", "brand"] if CFG.get("enrich_catalog_fields") else [])
     if second:
-        fields += ["image[0].url", "image[1].url", "image[1].tag[0]"]
         write_text("cards/second.json", json.dumps(sec_man, ensure_ascii=False, indent=0))
         keep2 = {os.path.basename(m["file"]) for m in sec_man.values()}
         for f in os.listdir(os.path.join(ROOT, "cards", "second")):
             if f.endswith(".jpg") and f not in keep2:
                 os.remove(os.path.join(ROOT, "cards", "second", f))
+        labels = list(second["sets"])
+        f2 = ["id", "title", "description", "availability", "condition", "price", "link", "image_link", "brand"] +              [f"custom_label_{n}" for n in range(len(labels))]
+        with open(os.path.join(ROOT, "feed", "catalog2.csv"), "w", newline="", encoding="utf-8") as fh:
+            w = csv.DictWriter(fh, fieldnames=f2, lineterminator="\n")
+            w.writeheader()
+            for pid, p in eligible.items():
+                m, s2 = manifest.get(pid), sec_man.get(pid)
+                # same gates as the main feed: the main card passed QC and the second card matches the product now
+                if paused or not (m and m["qc"] and s2 and s2["hash"] == cards.input_hash(p, s2["concept"])):
+                    continue
+                row = {"id": pid, "title": p["name"][:200], "description": p["name"], "availability": "in stock",
+                       "condition": "new", "price": f"{p['price']:.2f} EUR", "link": p["permalink"],
+                       "image_link": f"{base}/{s2['file']}", "brand": p["facts"].get("brand") or CFG.get("client", "")}
+                for n, lab in enumerate(labels):
+                    row[f"custom_label_{n}"] = lab if pid in sets[lab] else ""
+                w.writerow(row)
     with open(os.path.join(ROOT, "feed", "supplementary.csv"), "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=fields, lineterminator="\n")
         w.writeheader()
