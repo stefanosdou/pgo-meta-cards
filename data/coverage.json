@@ -85,10 +85,10 @@
  },
  "cosmetics": {
   "label": "Καλλυντικά & Περιποίηση",
-  "n": 239,
+  "n": 238,
   "facts": {
-   "brand": 235,
-   "volume": 219,
+   "brand": 234,
+   "volume": 218,
    "type": 194,
    "ingredient": 29,
    "spf": 17,
@@ -115,16 +115,16 @@
    "brand": 282,
    "volume": 120,
    "age": 76,
-   "pieces": 57,
+   "pieces": 58,
    "multi": 5
   }
  },
  "health": {
   "label": "Υγεία & Υγιεινή",
-  "n": 34,
+  "n": 33,
   "facts": {
-   "brand": 34,
-   "pieces": 21,
+   "brand": 33,
+   "pieces": 20,
    "volume": 3,
    "dims": 3
   }
