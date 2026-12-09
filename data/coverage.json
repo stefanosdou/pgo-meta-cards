@@ -66,11 +66,11 @@
  },
  "wipes": {
   "label": "Μωρομάντηλα",
-  "n": 49,
+  "n": 52,
   "facts": {
-   "pieces": 49,
-   "unit_price": 49,
-   "brand": 46,
+   "pieces": 52,
+   "unit_price": 52,
+   "brand": 49,
    "multi": 26
   }
  },
@@ -98,22 +98,22 @@
  },
  "home": {
   "label": "Σπίτι & Απορρυπαντικά",
-  "n": 220,
+  "n": 218,
   "facts": {
-   "brand": 217,
-   "volume": 119,
-   "pieces": 50,
+   "brand": 215,
+   "volume": 118,
+   "pieces": 49,
    "washes": 46,
-   "dims": 5,
-   "multi": 4
+   "multi": 4,
+   "dims": 4
   }
  },
  "baby": {
   "label": "Βρεφικά, φροντίδα & παιχνίδια",
-  "n": 313,
+  "n": 312,
   "facts": {
    "brand": 275,
-   "volume": 119,
+   "volume": 118,
    "age": 75,
    "pieces": 57,
    "multi": 5

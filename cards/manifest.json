@@ -26304,5 +26304,47 @@
 "name": "Care stores πανα βρακακι ακρατειας monthly pack Large 100-140cm 90 τμχ",
 "price": 37.99
 }
+},
+"1353701": {
+"hash": "3d2288633b",
+"file": "cards/1353701-3d2288633b.jpg",
+"concept": "C5",
+"family": "wipes",
+"share": 0.527,
+"qc": true,
+"built": "2026-12-09T10:24:32",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2022/08/5201410660029-1.jpg",
+"name": "Septona Αντιβακτηριδιακά Μαντηλάκια Χεριών Antiseptic 60τμχ 75% Ethanol",
+"price": 1.95
+}
+},
+"1353694": {
+"hash": "b4dcf20c28",
+"file": "cards/1353694-b4dcf20c28.jpg",
+"concept": "C5",
+"family": "wipes",
+"share": 0.466,
+"qc": true,
+"built": "2026-12-09T10:24:32",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2022/08/3cc64a79441a584a6f9ad66bdc579feb.png",
+"name": "Septona Antibacterial Hand Wipes Lemon Αντιβακτηριδιακά Μαντηλάκια Χεριών Λεμόνι με Καπάκι, 60τεμ",
+"price": 1.59
+}
+},
+"1353687": {
+"hash": "7fe5e19f07",
+"file": "cards/1353687-7fe5e19f07.jpg",
+"concept": "C5",
+"family": "wipes",
+"share": 0.422,
+"qc": true,
+"built": "2026-12-09T10:24:32",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2022/08/5201410072778-antivakriridiaka-mantilakia-septona-prasino-milo.jpg",
+"name": "SEPTONA ΜΑΝΤΗΛΙΑ REFRESH 60ΤΕΜ. ΠΡΑΣΙΝΟ ΜΗΛΟ",
+"price": 1.59
+}
 }
 }
