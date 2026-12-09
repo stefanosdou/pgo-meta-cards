@@ -66,12 +66,12 @@
  },
  "wipes": {
   "label": "Μωρομάντηλα",
-  "n": 52,
+  "n": 50,
   "facts": {
-   "pieces": 52,
-   "unit_price": 52,
-   "brand": 49,
-   "multi": 26
+   "pieces": 50,
+   "unit_price": 50,
+   "brand": 47,
+   "multi": 25
   }
  },
  "oral": {
@@ -98,11 +98,11 @@
  },
  "home": {
   "label": "Σπίτι & Απορρυπαντικά",
-  "n": 219,
+  "n": 218,
   "facts": {
-   "brand": 216,
+   "brand": 215,
    "volume": 118,
-   "pieces": 50,
+   "pieces": 49,
    "washes": 46,
    "multi": 4,
    "dims": 4
