@@ -36,17 +36,17 @@
  },
  "incontinence": {
   "label": "Ακράτεια",
-  "n": 112,
+  "n": 111,
   "facts": {
-   "pieces": 106,
+   "pieces": 105,
    "brand": 104,
-   "unit_price": 103,
+   "unit_price": 102,
    "size": 76,
    "absorb": 65,
    "line": 44,
    "pack": 33,
    "multi": 17,
-   "dims": 15,
+   "dims": 14,
    "size_no": 13,
    "kg": 1
   }
@@ -85,11 +85,11 @@
  },
  "cosmetics": {
   "label": "Καλλυντικά & Περιποίηση",
-  "n": 239,
+  "n": 240,
   "facts": {
-   "brand": 235,
-   "volume": 219,
-   "type": 194,
+   "brand": 236,
+   "volume": 220,
+   "type": 195,
    "ingredient": 29,
    "spf": 17,
    "pieces": 12,

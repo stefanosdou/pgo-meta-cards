@@ -26346,5 +26346,19 @@
 "name": "SEPTONA ΜΑΝΤΗΛΙΑ REFRESH 60ΤΕΜ. ΠΡΑΣΙΝΟ ΜΗΛΟ",
 "price": 1.59
 }
+},
+"1753306": {
+"hash": "5a86f14fea",
+"file": "cards/1753306-5a86f14fea.jpg",
+"concept": "C5",
+"family": "cosmetics",
+"share": 0.217,
+"qc": true,
+"built": "2026-12-09T13:14:39",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2025/06/63-037455.jpg",
+"name": "Tesori d’Oriente Madagascar Vanilla Κρέμώδες Αφρόλουτρο 500ml",
+"price": 3.99
+}
 }
 }
