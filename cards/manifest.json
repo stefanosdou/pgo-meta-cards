@@ -26360,5 +26360,61 @@
 "name": "Tesori d’Oriente Madagascar Vanilla Κρέμώδες Αφρόλουτρο 500ml",
 "price": 3.99
 }
+},
+"1753290": {
+"hash": "c733ea5de5",
+"file": "cards/1753290-c733ea5de5.jpg",
+"concept": "C5",
+"family": "cosmetics",
+"share": 0.217,
+"qc": true,
+"built": "2026-12-09T14:11:24",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2025/06/tesori-oriente-bath-cream-forest-500ml.webp",
+"name": "TESORI Oriente Bath Cream Forest αφρολουτρο 500ml",
+"price": 3.99
+}
+},
+"1753275": {
+"hash": "88085a4778",
+"file": "cards/1753275-88085a4778.jpg",
+"concept": "C5",
+"family": "cosmetics",
+"share": 0.219,
+"qc": true,
+"built": "2026-12-09T14:11:24",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2025/06/8008970057507_P_1.jpg",
+"name": "Tesori d’Oriente Αρωματικό Κρεμώδες Αφρόλουτρο Karma 500ml",
+"price": 3.99
+}
+},
+"1539611": {
+"hash": "61cb2e3177",
+"file": "cards/1539611-61cb2e3177.jpg",
+"concept": "C5",
+"family": "cosmetics",
+"share": 0.211,
+"qc": true,
+"built": "2026-12-09T14:11:24",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2024/07/63-037813.jpg",
+"name": "Tesori d’Oriente Αρωματικό Κρεμώδες Αφρόλουτρο Royal Oud 500ml",
+"price": 3.99
+}
+},
+"1441749": {
+"hash": "c600ef327d",
+"file": "cards/1441749-c600ef327d.jpg",
+"concept": "C5",
+"family": "cosmetics",
+"share": 0.187,
+"qc": true,
+"built": "2026-12-09T14:11:24",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/01/tesori-d-oriente-a-white-musk-500ml.jpg",
+"name": "TESORI D’Oriente Aφρόλουτρο White Musk 500ml",
+"price": 3.99
+}
 }
 }
