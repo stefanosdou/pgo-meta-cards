@@ -31,7 +31,7 @@ Usage:
   python -I code/build.py --no-step       do not advance the automatic rollout in this run
   python -I code/build.py --dry           no files written, only the summary
 """
-import argparse, csv, json, os, sys, time
+import argparse, csv, json, os, re, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cards
@@ -184,12 +184,18 @@ def main():
     sec_man_path = os.path.join(ROOT, "cards", "second.json")
     sec_man = json.load(open(sec_man_path, encoding="utf-8")) if os.path.exists(sec_man_path) else {}
     sec_waiting = sec_rendered = 0
-    if second:
-        sets = {k: {str(i) for i in v} for k, v in second["sets"].items()}
-        want = [i for i in eligible if any(i in v for v in sets.values()) and i not in holdout]
+    # Mirror feed (optional): switches/tiktok.json = {"concept": "X1", "source": "<url of the store's own XML feed>"}.
+    # feed/tiktok.xml is that feed as it is, with only the image of each product replaced by its seasonal card.
+    # It uses the same seasonal cards as the second catalog, for every product that can have one.
+    tt_path = os.path.join(ROOT, "switches", "tiktok.json")
+    mirror = json.load(open(tt_path, encoding="utf-8")) if os.path.exists(tt_path) else None
+    sets = {k: {str(i) for i in v} for k, v in second["sets"].items()} if second else {}
+    sec_concept = (second or mirror or {}).get("concept")
+    if second or mirror:
+        want = [i for i in eligible if (mirror or any(i in v for v in sets.values())) and (mirror or i not in holdout)]
         sec_todo = []
         for pid in want:
-            h = cards.input_hash(eligible[pid], second["concept"])
+            h = cards.input_hash(eligible[pid], sec_concept)
             if sec_man.get(pid, {}).get("hash") != h:
                 sec_todo.append((pid, h))
         sec_waiting = len(sec_todo)
@@ -206,8 +212,8 @@ def main():
         for pid, h in sec_todo:
             try:
                 fn = f"cards/second/{pid}-{h}.jpg"
-                cards.render(eligible[pid], second["concept"]).save(os.path.join(ROOT, fn), quality=82, optimize=True)
-                sec_man[pid] = {"hash": h, "file": fn, "concept": second["concept"]}
+                cards.render(eligible[pid], sec_concept).save(os.path.join(ROOT, fn), quality=82, optimize=True)
+                sec_man[pid] = {"hash": h, "file": fn, "concept": sec_concept}
                 sec_rendered += 1
             except Exception as e:
                 failed += 1
@@ -251,7 +257,7 @@ def main():
     print(f"eligible {len(eligible)} | cards ready {len(manifest)} | waiting for a card {waiting - rendered} | rendered now {rendered} | "
           f"changed on site {stale} | failed {failed} | rollout {count}" + (f" of target {target}" if target >= 0 else "") +
           f" | in CSV {len(rows)} (cards {len(with_card)}, back to store photo {reverted}) | holdout {len(holdout)} | paused {paused}" +
-          (f" | second catalog cards {len(sec_man)} (waiting {sec_waiting - sec_rendered})" if second else ""))
+          (f" | seasonal cards {len(sec_man)} (waiting {sec_waiting - sec_rendered})" if second or mirror else ""))
     if a.dry:
         return
     if not base and rows:
@@ -259,21 +265,52 @@ def main():
     save_manifest()
     os.makedirs(os.path.join(ROOT, "feed"), exist_ok=True)
     fields = ["id", "image_link"] + (["product_type", "custom_label_0", "brand"] if CFG.get("enrich_catalog_fields") else [])
-    if second:
+    def seasonal_ok(pid):
+        # same gates as the main feed: the main card passed QC and the seasonal card matches the product now
+        p, m, s2 = eligible.get(pid), manifest.get(pid), sec_man.get(pid)
+        return bool(not paused and p and m and m["qc"] and s2 and s2["hash"] == cards.input_hash(p, s2["concept"]))
+    if second or mirror:
         write_text("cards/second.json", json.dumps(sec_man, ensure_ascii=False, indent=0))
         keep2 = {os.path.basename(m["file"]) for m in sec_man.values()}
         for f in os.listdir(os.path.join(ROOT, "cards", "second")):
             if f.endswith(".jpg") and f not in keep2:
                 os.remove(os.path.join(ROOT, "cards", "second", f))
+    if mirror:
+        src = None
+        try:
+            req = urllib.request.Request(mirror["source"], headers={"User-Agent": "Mozilla/5.0 (dpa-cards)"})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                src = r.read().decode("utf-8")
+        except Exception as e:
+            print("mirror feed: source not readable, the last file stays as it is:", e)
+        # a short or broken answer must never replace a good file
+        if src and src.count("<item>") >= mirror.get("min_items", 500) and src.rstrip().endswith("</rss>"):
+            swapped = [0]
+            def swap(mo):
+                item = mo.group(0)
+                sid = re.search(r"<g:sku_id>\s*(\d+)\s*</g:sku_id>", item)
+                if not sid or not seasonal_ok(sid.group(1)):
+                    return item
+                new, n = re.subn(r"<g:image_link>.*?</g:image_link>",
+                                 lambda _: f"<g:image_link>{base}/{sec_man[sid.group(1)]['file']}</g:image_link>",
+                                 item, count=1, flags=re.S)
+                swapped[0] += n
+                return new
+            out = re.sub(r"<item>.*?</item>", swap, src, flags=re.S)
+            with open(os.path.join(ROOT, "feed", "tiktok.xml"), "w", encoding="utf-8", newline="") as fh:
+                fh.write(out)
+            print(f"mirror feed: {src.count('<item>')} products, {swapped[0]} with a seasonal card")
+        elif src:
+            print("mirror feed: source looks incomplete, the last file stays as it is")
+    if second:
         labels = list(second["sets"])
         f2 = ["id", "title", "description", "availability", "condition", "price", "link", "image_link", "brand"] +              [f"custom_label_{n}" for n in range(len(labels))]
         with open(os.path.join(ROOT, "feed", "catalog2.csv"), "w", newline="", encoding="utf-8") as fh:
             w = csv.DictWriter(fh, fieldnames=f2, lineterminator="\n")
             w.writeheader()
             for pid, p in eligible.items():
-                m, s2 = manifest.get(pid), sec_man.get(pid)
-                # same gates as the main feed: the main card passed QC and the second card matches the product now
-                if paused or not (m and m["qc"] and s2 and s2["hash"] == cards.input_hash(p, s2["concept"])):
+                s2 = sec_man.get(pid)
+                if not seasonal_ok(pid) or not any(pid in v for v in sets.values()):
                     continue
                 row = {"id": pid, "title": p["name"][:200], "description": p["name"], "availability": "in stock",
                        "condition": "new", "price": f"{p['price']:.2f} EUR", "link": p["permalink"],
