@@ -22,32 +22,33 @@
  },
  "diapers": {
   "label": "Παιδικές πάνες",
-  "n": 326,
+  "n": 331,
   "facts": {
-   "kg": 319,
-   "size_no": 317,
-   "brand": 315,
-   "pieces": 296,
-   "unit_price": 296,
-   "line": 289,
-   "pack": 221,
-   "multi": 38
+   "kg": 322,
+   "brand": 320,
+   "size_no": 320,
+   "pieces": 301,
+   "unit_price": 301,
+   "line": 294,
+   "pack": 223,
+   "multi": 39,
+   "dims": 2
   }
  },
  "incontinence": {
   "label": "Ακράτεια",
-  "n": 112,
+  "n": 114,
   "facts": {
-   "pieces": 106,
-   "brand": 104,
-   "unit_price": 103,
-   "size": 76,
+   "pieces": 108,
+   "brand": 106,
+   "unit_price": 105,
+   "size": 78,
    "absorb": 65,
-   "line": 44,
+   "line": 46,
    "pack": 33,
    "multi": 17,
    "dims": 15,
-   "size_no": 13,
+   "size_no": 15,
    "kg": 1
   }
  },
