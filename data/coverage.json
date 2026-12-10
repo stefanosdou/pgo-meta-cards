@@ -10,13 +10,13 @@
  },
  "korean": {
   "label": "Korean Beauty",
-  "n": 197,
+  "n": 196,
   "facts": {
-   "brand": 196,
-   "type": 189,
+   "brand": 195,
+   "type": 188,
    "volume": 158,
-   "ingredient": 125,
-   "pieces": 27,
+   "ingredient": 124,
+   "pieces": 26,
    "spf": 14
   }
  },
@@ -85,10 +85,10 @@
  },
  "cosmetics": {
   "label": "Καλλυντικά & Περιποίηση",
-  "n": 244,
+  "n": 243,
   "facts": {
-   "brand": 240,
-   "volume": 224,
+   "brand": 239,
+   "volume": 223,
    "type": 199,
    "ingredient": 29,
    "spf": 17,
@@ -110,7 +110,7 @@
  },
  "baby": {
   "label": "Βρεφικά, φροντίδα & παιχνίδια",
-  "n": 312,
+  "n": 311,
   "facts": {
    "brand": 275,
    "volume": 118,
@@ -121,10 +121,10 @@
  },
  "health": {
   "label": "Υγεία & Υγιεινή",
-  "n": 32,
+  "n": 33,
   "facts": {
-   "brand": 32,
-   "pieces": 19,
+   "brand": 33,
+   "pieces": 20,
    "volume": 3,
    "dims": 3
   }
