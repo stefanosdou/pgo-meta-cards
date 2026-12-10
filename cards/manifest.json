@@ -26416,5 +26416,19 @@
 "name": "Pampers Πανες Premium Care Pants Monthly Pack (114τεμ) Νo4 (9-15kg)",
 "price": 29.99
 }
+},
+"942825": {
+"hash": "a9fda0f261",
+"file": "cards/942825-a9fda0f261.jpg",
+"concept": "C5",
+"family": "oral",
+"share": 0.154,
+"qc": true,
+"built": "2026-12-10T09:05:32",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2020/04/bfda9b7d0cf3a0fb384054fceb842b04.jpeg",
+"name": "Frezyderm Toothpaste Odor Blocker 1450ppm Για την Καταπολέμηση της Κακοσμίας 75ml",
+"price": 5.58
+}
 }
 }

@@ -76,10 +76,10 @@
  },
  "oral": {
   "label": "Στοματική υγιεινή",
-  "n": 99,
+  "n": 100,
   "facts": {
-   "brand": 98,
-   "volume": 33,
+   "brand": 99,
+   "volume": 34,
    "pieces": 27
   }
  },
@@ -121,10 +121,10 @@
  },
  "health": {
   "label": "Υγεία & Υγιεινή",
-  "n": 33,
+  "n": 32,
   "facts": {
-   "brand": 33,
-   "pieces": 20,
+   "brand": 32,
+   "pieces": 19,
    "volume": 3,
    "dims": 3
   }
