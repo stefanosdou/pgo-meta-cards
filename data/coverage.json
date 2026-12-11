@@ -22,15 +22,15 @@
  },
  "diapers": {
   "label": "Παιδικές πάνες",
-  "n": 323,
+  "n": 322,
   "facts": {
    "kg": 314,
-   "brand": 312,
-   "size_no": 312,
-   "pieces": 296,
-   "unit_price": 296,
-   "line": 290,
-   "pack": 218,
+   "brand": 311,
+   "size_no": 311,
+   "pieces": 295,
+   "unit_price": 295,
+   "line": 289,
+   "pack": 217,
    "multi": 38,
    "dims": 2
   }
