@@ -26430,5 +26430,33 @@
 "name": "Frezyderm Toothpaste Odor Blocker 1450ppm Για την Καταπολέμηση της Κακοσμίας 75ml",
 "price": 5.58
 }
+},
+"942824": {
+"hash": "179f46db23",
+"file": "cards/942824-179f46db23.jpg",
+"concept": "C5",
+"family": "oral",
+"share": 0.156,
+"qc": true,
+"built": "2026-12-11T08:42:32",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2020/04/ccfaaa3febc61acbcd49b7bb802aaf98.jpg",
+"name": "Frezyderm Gingivital Toothpaste Οδοντόκρεμα – Αντιμετώπιση Συμπτωμάτων Ουλίτιδας 75ml",
+"price": 4.25
+}
+},
+"942821": {
+"hash": "f58a781f6f",
+"file": "cards/942821-f58a781f6f.jpg",
+"concept": "C5",
+"family": "oral",
+"share": 0.171,
+"qc": true,
+"built": "2026-12-11T08:42:32",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2020/04/5202888281037.jpeg",
+"name": "Frezyderm Plaque και Tartar Toothpaste 1.450ppm – Οδοντόκρεμα 75ml",
+"price": 4.29
+}
 }
 }

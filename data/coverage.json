@@ -10,12 +10,12 @@
  },
  "korean": {
   "label": "Korean Beauty",
-  "n": 196,
+  "n": 195,
   "facts": {
-   "brand": 195,
-   "type": 188,
-   "volume": 158,
-   "ingredient": 124,
+   "brand": 194,
+   "type": 187,
+   "volume": 157,
+   "ingredient": 123,
    "pieces": 26,
    "spf": 14
   }
@@ -54,11 +54,11 @@
  },
  "vitamins": {
   "label": "Βιταμίνες & Συμπληρώματα",
-  "n": 195,
+  "n": 196,
   "facts": {
-   "brand": 194,
-   "need": 189,
-   "count": 166,
+   "brand": 195,
+   "need": 190,
+   "count": 167,
    "dose": 95,
    "volume": 11,
    "multi": 5,
@@ -77,11 +77,11 @@
  },
  "oral": {
   "label": "Στοματική υγιεινή",
-  "n": 100,
+  "n": 101,
   "facts": {
-   "brand": 99,
-   "volume": 34,
-   "pieces": 27
+   "brand": 101,
+   "volume": 36,
+   "pieces": 26
   }
  },
  "cosmetics": {
@@ -114,18 +114,18 @@
   "n": 311,
   "facts": {
    "brand": 275,
-   "volume": 118,
-   "age": 75,
+   "volume": 119,
+   "age": 74,
    "pieces": 57,
    "multi": 5
   }
  },
  "health": {
   "label": "Υγεία & Υγιεινή",
-  "n": 32,
+  "n": 31,
   "facts": {
-   "brand": 32,
-   "pieces": 19,
+   "brand": 31,
+   "pieces": 18,
    "volume": 3,
    "dims": 3
   }
