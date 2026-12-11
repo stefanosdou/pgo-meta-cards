@@ -67,12 +67,12 @@
  },
  "wipes": {
   "label": "Μωρομάντηλα",
-  "n": 48,
+  "n": 47,
   "facts": {
-   "pieces": 48,
-   "unit_price": 48,
-   "brand": 45,
-   "multi": 24
+   "pieces": 47,
+   "unit_price": 47,
+   "brand": 44,
+   "multi": 23
   }
  },
  "oral": {
