@@ -22,14 +22,14 @@
  },
  "diapers": {
   "label": "Παιδικές πάνες",
-  "n": 320,
+  "n": 321,
   "facts": {
-   "kg": 311,
-   "brand": 309,
-   "size_no": 309,
-   "pieces": 293,
-   "unit_price": 293,
-   "line": 287,
+   "kg": 312,
+   "size_no": 311,
+   "brand": 310,
+   "pieces": 294,
+   "unit_price": 294,
+   "line": 288,
    "pack": 216,
    "multi": 38,
    "dims": 2
@@ -37,13 +37,13 @@
  },
  "incontinence": {
   "label": "Ακράτεια",
-  "n": 113,
+  "n": 114,
   "facts": {
-   "pieces": 107,
-   "brand": 105,
-   "unit_price": 104,
-   "size": 77,
-   "absorb": 64,
+   "pieces": 108,
+   "brand": 106,
+   "unit_price": 105,
+   "size": 78,
+   "absorb": 65,
    "line": 46,
    "pack": 33,
    "multi": 17,
@@ -67,12 +67,12 @@
  },
  "wipes": {
   "label": "Μωρομάντηλα",
-  "n": 47,
+  "n": 46,
   "facts": {
-   "pieces": 47,
-   "unit_price": 47,
-   "brand": 44,
-   "multi": 23
+   "pieces": 46,
+   "unit_price": 46,
+   "brand": 43,
+   "multi": 22
   }
  },
  "oral": {
