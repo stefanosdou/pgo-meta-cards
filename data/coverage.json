@@ -77,11 +77,11 @@
  },
  "oral": {
   "label": "Στοματική υγιεινή",
-  "n": 100,
+  "n": 101,
   "facts": {
-   "brand": 100,
+   "brand": 101,
    "volume": 36,
-   "pieces": 25
+   "pieces": 26
   }
  },
  "cosmetics": {
