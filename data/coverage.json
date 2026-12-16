@@ -122,10 +122,10 @@
  },
  "health": {
   "label": "Υγεία & Υγιεινή",
-  "n": 33,
+  "n": 34,
   "facts": {
-   "brand": 33,
-   "pieces": 19,
+   "brand": 34,
+   "pieces": 20,
    "dims": 4,
    "volume": 3
   }
