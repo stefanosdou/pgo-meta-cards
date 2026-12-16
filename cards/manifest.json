@@ -26682,5 +26682,19 @@
 "name": "Care stores απορροφητικα υποσεντονα 60χ90 30 τμχ",
 "price": 5.99
 }
+},
+"975022": {
+"hash": "ba7ee4ad5a",
+"file": "cards/975022-ba7ee4ad5a.jpg",
+"concept": "C5",
+"family": "baby",
+"share": 0.256,
+"qc": true,
+"built": "2026-12-16T10:38:52",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2021/01/23_20170407125002.png",
+"name": "Munchkin Σετ με 6 Πολύχρωμα Βρεφικά Μαλακά Μαχαιροπιρουνα 12Μ+ (6 Τεμάχια)",
+"price": 6.5
+}
 }
 }
