@@ -22,14 +22,14 @@
  },
  "diapers": {
   "label": "Παιδικές πάνες",
-  "n": 315,
+  "n": 316,
   "facts": {
-   "size_no": 306,
-   "kg": 306,
-   "brand": 304,
-   "pieces": 291,
-   "unit_price": 291,
-   "line": 286,
+   "size_no": 307,
+   "kg": 307,
+   "brand": 305,
+   "pieces": 292,
+   "unit_price": 292,
+   "line": 287,
    "pack": 213,
    "multi": 36,
    "dims": 2
@@ -77,10 +77,10 @@
  },
  "oral": {
   "label": "Στοματική υγιεινή",
-  "n": 101,
+  "n": 99,
   "facts": {
-   "brand": 101,
-   "volume": 36,
+   "brand": 99,
+   "volume": 34,
    "pieces": 26
   }
  },
