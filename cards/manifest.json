@@ -26696,5 +26696,61 @@
 "name": "Munchkin Σετ με 6 Πολύχρωμα Βρεφικά Μαλακά Μαχαιροπιρουνα 12Μ+ (6 Τεμάχια)",
 "price": 6.5
 }
+},
+"1978460": {
+"hash": "2aaa8ff1d9",
+"file": "cards/1978460-2aaa8ff1d9.jpg",
+"concept": "C5",
+"family": "wipes",
+"share": 0.601,
+"qc": true,
+"built": "2026-12-16T17:16:46",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/12/septona-water-wipes-99-nero-lefko-tsai-3x80-main-1612.webp",
+"name": "Septona Water Μωρομάντηλα με 99% Νερό Άρωμα Λευκό Τσάι 3×80τμχ",
+"price": 2.75
+}
+},
+"1978451": {
+"hash": "1ed693a890",
+"file": "cards/1978451-1ed693a890.jpg",
+"concept": "C5",
+"family": "wipes",
+"share": 0.414,
+"qc": true,
+"built": "2026-12-16T17:16:46",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/12/septona-water-wipes-99-nero-monthly-pack-18x80-kouta.webp",
+"name": "Septona Water Μωρομάντηλα με 99% Νερό Χωρίς Άρωμα, Χωρίς Οινόπνευμα & Parabens Monthly Pack 18×80τμχ",
+"price": 13.99
+}
+},
+"1978447": {
+"hash": "1526cbb001",
+"file": "cards/1978447-1526cbb001.jpg",
+"concept": "C5",
+"family": "wipes",
+"share": 0.599,
+"qc": true,
+"built": "2026-12-16T17:16:46",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/12/septona-water-wipes-99-nero-triantafyllo-3x80-main-1612.webp",
+"name": "Septona Water Μωρομάντηλα με 99% Νερό Άρωμα Τριαντάφυλλο 3×80τμχ",
+"price": 2.75
+}
+},
+"1978446": {
+"hash": "0017675cc5",
+"file": "cards/1978446-0017675cc5.jpg",
+"concept": "C5",
+"family": "wipes",
+"share": 0.602,
+"qc": true,
+"built": "2026-12-16T17:16:46",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/12/septona-water-wipes-99-nero-xoris-aroma-3x80-main-1612.webp",
+"name": "Septona Water Μωρομάντηλα με 99% Νερό Χωρίς Άρωμα 3×80τμχ",
+"price": 2.75
+}
 }
 }
