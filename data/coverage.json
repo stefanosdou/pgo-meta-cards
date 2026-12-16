@@ -132,7 +132,10 @@
  },
  "other": {
   "label": "Λοιπά",
-  "n": 9,
-  "facts": {}
+  "n": 10,
+  "facts": {
+   "multi": 1,
+   "pieces": 1
+  }
  }
 }
