@@ -26654,5 +26654,33 @@
 "name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No6 13-18 Kg SuperPack 114τμχ (3×38τμχ)",
 "price": 28.49
 }
+},
+"1523810": {
+"hash": "7a34b4144b",
+"file": "cards/1523810-7a34b4144b.jpg",
+"concept": "C5",
+"family": "incontinence",
+"share": 0.482,
+"qc": true,
+"built": "2026-12-16T09:42:21",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2024/07/284911bd-012b-42ae-8d02-85a85a1f2154-2.png",
+"name": "Care stores απορροφητικα υποσεντονα 60χ90 Monthly Pack 120 τμχ",
+"price": 22.99
+}
+},
+"1523539": {
+"hash": "4ff82d53e4",
+"file": "cards/1523539-4ff82d53e4.jpg",
+"concept": "C5",
+"family": "incontinence",
+"share": 0.494,
+"qc": true,
+"built": "2026-12-16T09:42:21",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2024/07/1-4.png",
+"name": "Care stores απορροφητικα υποσεντονα 60χ90 30 τμχ",
+"price": 5.99
+}
 }
 }
