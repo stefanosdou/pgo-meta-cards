@@ -377,20 +377,6 @@
 "price": 39.99
 }
 },
-"1866839": {
-"hash": "2bfaf7ec2f",
-"file": "cards/1866839-2bfaf7ec2f.jpg",
-"concept": "C5",
-"family": "diapers",
-"share": 0.391,
-"qc": true,
-"built": "2026-11-25T16:10:41",
-"from": {
-"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/03/Pampers-Pants-πανα-βρακακι-Monthly-Pack-No7-17kg-128-τμχ.webp",
-"name": "Pampers Pants πανα βρακακι Monthly Pack No7 15+kg 128 τμχ",
-"price": 40.45
-}
-},
 "1866832": {
 "hash": "d7c7f459ed",
 "file": "cards/1866832-d7c7f459ed.jpg",
@@ -543,20 +529,6 @@
 "image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/02/80874254_8006530140232_PAMPERS-WIPES-AQUA-SOFT-TOUCH-1X15X60-EBOX_PI-scaled.png",
 "name": "Pampers Aqua Soft Touch Μωρομάντηλα – 15 Συσκευασίες x 60 Μωρομάντηλα (900 Τεμάχια) e-box",
 "price": 19.99
-}
-},
-"1866848": {
-"hash": "b6aa124757",
-"file": "cards/1866848-b6aa124757.jpg",
-"concept": "C5",
-"family": "diapers",
-"share": 0.392,
-"qc": true,
-"built": "2026-11-25T16:10:42",
-"from": {
-"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/03/Πάνες-Pampers-Pants-Monthly-Pack-No3-6-11kg-210-τεμ.webp",
-"name": "Πάνες Pampers Pants Monthly Pack No3 (6-11kg) 210 τεμ",
-"price": 40.49
 }
 },
 "1558601": {
@@ -8763,48 +8735,6 @@
 "price": 5.95
 }
 },
-"1504375": {
-"hash": "c1476ba7be",
-"file": "cards/1504375-c1476ba7be.jpg",
-"concept": "C5",
-"family": "diapers",
-"share": 0.326,
-"qc": true,
-"built": "2026-11-25T16:11:39",
-"from": {
-"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263082573_bundleX3_1.png",
-"name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No3 4-9 Kg SuperPack 168τμχ (3χ56τμχ)",
-"price": 28.99
-}
-},
-"1504383": {
-"hash": "3816f7c3e8",
-"file": "cards/1504383-3816f7c3e8.jpg",
-"concept": "C5",
-"family": "diapers",
-"share": 0.331,
-"qc": true,
-"built": "2026-11-25T16:11:39",
-"from": {
-"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263082580_bundleX3_1.png",
-"name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No4 8-13 Kg SuperPack 150τμχ (3×50τμχ)",
-"price": 28.99
-}
-},
-"1504384": {
-"hash": "60bcc5711b",
-"file": "cards/1504384-60bcc5711b.jpg",
-"concept": "C5",
-"family": "diapers",
-"share": 0.332,
-"qc": true,
-"built": "2026-11-25T16:11:39",
-"from": {
-"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263082597_bundleX3_1.png",
-"name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No4+ 10-15 Kg SuperPack 138τμχ (3×46τμχ)",
-"price": 28.99
-}
-},
 "1504385": {
 "hash": "a8fd172457",
 "file": "cards/1504385-a8fd172457.jpg",
@@ -10175,20 +10105,6 @@
 "image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/03/Πάνες-Pampers-Premium-Care-Monthly-Pack-Νο2-4-8kg-246τεμ.webp",
 "name": "Πάνες Pampers Premium Care Monthly Pack Νο2 (4-8kg) 246τεμ",
 "price": 38.49
-}
-},
-"1866847": {
-"hash": "1b3511bf9f",
-"file": "cards/1866847-1b3511bf9f.jpg",
-"concept": "C5",
-"family": "diapers",
-"share": 0.397,
-"qc": true,
-"built": "2026-11-25T16:11:57",
-"from": {
-"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/03/Πάνες-Pampers-Pants-Monthly-Pack-No4-186τεμ.webp",
-"name": "Πάνες Pampers Pants Monthly Pack No4 186τεμ",
-"price": 40.4
 }
 },
 "1870155": {
@@ -26653,6 +26569,90 @@
 "image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/12/avenir-play-n-colour-window-art-jungle-main-1975836.webp",
 "name": "Avenir Play ‘n’ Colour Window Art Jungle Σετ Ζωγραφικής σε Τζάμι με Κηρομπογιές & Αυτοκόλλητα 3+",
 "price": 10.95
+}
+},
+"1866839": {
+"hash": "14082a22db",
+"file": "cards/1866839-14082a22db.jpg",
+"concept": "C5",
+"family": "diapers",
+"share": 0.391,
+"qc": true,
+"built": "2026-12-16T07:49:11",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/03/Pampers-Pants-πανα-βρακακι-Monthly-Pack-No7-17kg-128-τμχ.webp",
+"name": "Pampers Pants πανα βρακακι Monthly Pack No7 15+kg 128 τμχ",
+"price": 39.99
+}
+},
+"1866848": {
+"hash": "0bab08e11c",
+"file": "cards/1866848-0bab08e11c.jpg",
+"concept": "C5",
+"family": "diapers",
+"share": 0.392,
+"qc": true,
+"built": "2026-12-16T07:49:11",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/03/Πάνες-Pampers-Pants-Monthly-Pack-No3-6-11kg-210-τεμ.webp",
+"name": "Πάνες Pampers Pants Monthly Pack No3 (6-11kg) 210 τεμ",
+"price": 39.99
+}
+},
+"1504375": {
+"hash": "f98f0202cc",
+"file": "cards/1504375-f98f0202cc.jpg",
+"concept": "C5",
+"family": "diapers",
+"share": 0.326,
+"qc": true,
+"built": "2026-12-16T07:49:11",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263082573_bundleX3_1.png",
+"name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No3 4-9 Kg SuperPack 168τμχ (3χ56τμχ)",
+"price": 29.99
+}
+},
+"1504383": {
+"hash": "13e4c5775e",
+"file": "cards/1504383-13e4c5775e.jpg",
+"concept": "C5",
+"family": "diapers",
+"share": 0.331,
+"qc": true,
+"built": "2026-12-16T07:49:11",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263082580_bundleX3_1.png",
+"name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No4 8-13 Kg SuperPack 150τμχ (3×50τμχ)",
+"price": 29.99
+}
+},
+"1504384": {
+"hash": "ed7c1d1198",
+"file": "cards/1504384-ed7c1d1198.jpg",
+"concept": "C5",
+"family": "diapers",
+"share": 0.332,
+"qc": true,
+"built": "2026-12-16T07:49:12",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263082597_bundleX3_1.png",
+"name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No4+ 10-15 Kg SuperPack 138τμχ (3×46τμχ)",
+"price": 29.99
+}
+},
+"1866847": {
+"hash": "04c5709ff6",
+"file": "cards/1866847-04c5709ff6.jpg",
+"concept": "C5",
+"family": "diapers",
+"share": 0.397,
+"qc": true,
+"built": "2026-12-16T07:49:12",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/03/Πάνες-Pampers-Pants-Monthly-Pack-No4-186τεμ.webp",
+"name": "Πάνες Pampers Pants Monthly Pack No4 186τεμ",
+"price": 39.99
 }
 }
 }
