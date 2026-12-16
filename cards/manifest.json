@@ -1147,20 +1147,6 @@
 "price": 26.0
 }
 },
-"1504388": {
-"hash": "6d9a923660",
-"file": "cards/1504388-6d9a923660.jpg",
-"concept": "C5",
-"family": "diapers",
-"share": 0.332,
-"qc": true,
-"built": "2026-11-25T16:10:47",
-"from": {
-"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263826405_bundleX3_1.png",
-"name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No7 15+ Kg SuperPack 108τμχ (3×36τμχ)",
-"price": 27.49
-}
-},
 "1858013": {
 "hash": "ef6bab18aa",
 "file": "cards/1858013-ef6bab18aa.jpg",
@@ -8761,20 +8747,6 @@
 "image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263082634_bundleX3_1.png",
 "name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No5+ 12-17 Kg SuperPack 126τμχ (3×42τμχ)",
 "price": 28.99
-}
-},
-"1504387": {
-"hash": "ffc7f7118b",
-"file": "cards/1504387-ffc7f7118b.jpg",
-"concept": "C5",
-"family": "diapers",
-"share": 0.33,
-"qc": true,
-"built": "2026-11-25T16:11:40",
-"from": {
-"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263826108_bundleX3_1.png",
-"name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No6 13-18 Kg SuperPack 114τμχ (3×38τμχ)",
-"price": 27.49
 }
 },
 "1506350": {
@@ -26653,6 +26625,34 @@
 "image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/03/Πάνες-Pampers-Pants-Monthly-Pack-No4-186τεμ.webp",
 "name": "Πάνες Pampers Pants Monthly Pack No4 186τεμ",
 "price": 39.99
+}
+},
+"1504388": {
+"hash": "11a6b41fff",
+"file": "cards/1504388-11a6b41fff.jpg",
+"concept": "C5",
+"family": "diapers",
+"share": 0.332,
+"qc": true,
+"built": "2026-12-16T08:45:46",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263826405_bundleX3_1.png",
+"name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No7 15+ Kg SuperPack 108τμχ (3×36τμχ)",
+"price": 28.49
+}
+},
+"1504387": {
+"hash": "e4a5f76a50",
+"file": "cards/1504387-e4a5f76a50.jpg",
+"concept": "C5",
+"family": "diapers",
+"share": 0.33,
+"qc": true,
+"built": "2026-12-16T08:45:46",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263826108_bundleX3_1.png",
+"name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No6 13-18 Kg SuperPack 114τμχ (3×38τμχ)",
+"price": 28.49
 }
 }
 }
