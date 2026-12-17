@@ -37,28 +37,28 @@
  },
  "incontinence": {
   "label": "Ακράτεια",
-  "n": 116,
+  "n": 114,
   "facts": {
-   "pieces": 111,
-   "unit_price": 108,
-   "brand": 107,
-   "size": 79,
-   "absorb": 66,
+   "pieces": 108,
+   "brand": 105,
+   "unit_price": 105,
+   "size": 76,
+   "absorb": 63,
    "line": 47,
-   "pack": 34,
+   "pack": 33,
    "dims": 17,
-   "multi": 17,
+   "multi": 16,
    "size_no": 15,
    "kg": 1
   }
  },
  "vitamins": {
   "label": "Βιταμίνες & Συμπληρώματα",
-  "n": 195,
+  "n": 194,
   "facts": {
-   "brand": 194,
-   "need": 189,
-   "count": 167,
+   "brand": 193,
+   "need": 188,
+   "count": 166,
    "dose": 94,
    "volume": 10,
    "multi": 5,
@@ -99,12 +99,12 @@
  },
  "home": {
   "label": "Σπίτι & Απορρυπαντικά",
-  "n": 215,
+  "n": 216,
   "facts": {
-   "brand": 212,
+   "brand": 213,
    "volume": 117,
    "pieces": 50,
-   "washes": 44,
+   "washes": 45,
    "multi": 5,
    "dims": 4
   }
