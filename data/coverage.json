@@ -22,16 +22,16 @@
  },
  "diapers": {
   "label": "Παιδικές πάνες",
-  "n": 313,
+  "n": 309,
   "facts": {
-   "size_no": 304,
-   "kg": 304,
-   "brand": 302,
-   "pieces": 289,
-   "unit_price": 289,
-   "line": 284,
-   "pack": 210,
-   "multi": 35,
+   "size_no": 300,
+   "kg": 300,
+   "brand": 298,
+   "pieces": 287,
+   "unit_price": 287,
+   "line": 280,
+   "pack": 207,
+   "multi": 34,
    "dims": 2
   }
  },
@@ -111,11 +111,11 @@
  },
  "baby": {
   "label": "Βρεφικά, φροντίδα & παιχνίδια",
-  "n": 322,
+  "n": 321,
   "facts": {
-   "brand": 286,
+   "brand": 285,
    "volume": 117,
-   "age": 73,
+   "age": 72,
    "pieces": 59,
    "multi": 5
   }

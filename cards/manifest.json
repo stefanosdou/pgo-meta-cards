@@ -26752,5 +26752,19 @@
 "name": "Septona Water Μωρομάντηλα με 99% Νερό Χωρίς Άρωμα 3×80τμχ",
 "price": 2.75
 }
+},
+"1578104": {
+"hash": "1dc2d90571",
+"file": "cards/1578104-1dc2d90571.jpg",
+"concept": "C5",
+"family": "diapers",
+"share": 0.397,
+"qc": true,
+"built": "2026-12-18T14:35:28",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2024/11/8006540156599_PAMPERS_HARMONYΜΕΓSIZE34Χ31-2.png",
+"name": "Πάνες Pampers Harmonie Value Pack Νο3 (6-10kg) 31τεμ",
+"price": 9.99
+}
 }
 }
