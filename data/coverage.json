@@ -54,11 +54,11 @@
  },
  "vitamins": {
   "label": "Βιταμίνες & Συμπληρώματα",
-  "n": 194,
+  "n": 193,
   "facts": {
-   "brand": 193,
-   "need": 188,
-   "count": 166,
+   "brand": 192,
+   "need": 187,
+   "count": 165,
    "dose": 94,
    "volume": 10,
    "multi": 5,
@@ -111,12 +111,12 @@
  },
  "baby": {
   "label": "Βρεφικά, φροντίδα & παιχνίδια",
-  "n": 318,
+  "n": 317,
   "facts": {
-   "brand": 283,
+   "brand": 282,
    "volume": 116,
    "age": 71,
-   "pieces": 59,
+   "pieces": 58,
    "multi": 5
   }
  },
