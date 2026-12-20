@@ -37,14 +37,14 @@
  },
  "incontinence": {
   "label": "Ακράτεια",
-  "n": 114,
+  "n": 115,
   "facts": {
-   "pieces": 108,
-   "brand": 105,
-   "unit_price": 105,
-   "size": 76,
-   "absorb": 64,
-   "line": 44,
+   "pieces": 109,
+   "brand": 106,
+   "unit_price": 106,
+   "size": 77,
+   "absorb": 65,
+   "line": 45,
    "pack": 33,
    "dims": 17,
    "multi": 16,
@@ -111,10 +111,10 @@
  },
  "baby": {
   "label": "Βρεφικά, φροντίδα & παιχνίδια",
-  "n": 316,
+  "n": 319,
   "facts": {
-   "brand": 281,
-   "volume": 116,
+   "brand": 283,
+   "volume": 117,
    "age": 71,
    "pieces": 58,
    "multi": 5
