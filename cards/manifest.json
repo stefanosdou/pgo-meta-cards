@@ -8721,34 +8721,6 @@
 "price": 5.95
 }
 },
-"1504385": {
-"hash": "a8fd172457",
-"file": "cards/1504385-a8fd172457.jpg",
-"concept": "C5",
-"family": "diapers",
-"share": 0.332,
-"qc": true,
-"built": "2026-11-25T16:11:39",
-"from": {
-"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263082603_bundleX3_1.png",
-"name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No5 11-16 Kg SuperPack 132τμχ (3×44τμχ)",
-"price": 28.99
-}
-},
-"1504386": {
-"hash": "1cb30dc2ce",
-"file": "cards/1504386-1cb30dc2ce.jpg",
-"concept": "C5",
-"family": "diapers",
-"share": 0.331,
-"qc": true,
-"built": "2026-11-25T16:11:40",
-"from": {
-"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263082634_bundleX3_1.png",
-"name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No5+ 12-17 Kg SuperPack 126τμχ (3×42τμχ)",
-"price": 28.99
-}
-},
 "1506350": {
 "hash": "2871e6af90",
 "file": "cards/1506350-2871e6af90.jpg",
@@ -26765,6 +26737,76 @@
 "image": "https://www.panesgiaolous.gr/wp-content/uploads/2024/11/8006540156599_PAMPERS_HARMONYΜΕΓSIZE34Χ31-2.png",
 "name": "Πάνες Pampers Harmonie Value Pack Νο3 (6-10kg) 31τεμ",
 "price": 9.99
+}
+},
+"1504385": {
+"hash": "069075135c",
+"file": "cards/1504385-069075135c.jpg",
+"concept": "C5",
+"family": "diapers",
+"share": 0.332,
+"qc": true,
+"built": "2026-12-21T14:09:31",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263082603_bundleX3_1.png",
+"name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No5 11-16 Kg SuperPack 132τμχ (3×44τμχ)",
+"price": 29.99
+}
+},
+"1504386": {
+"hash": "416fb7c95e",
+"file": "cards/1504386-416fb7c95e.jpg",
+"concept": "C5",
+"family": "diapers",
+"share": 0.331,
+"qc": true,
+"built": "2026-12-21T14:09:31",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2023/10/5201263082634_bundleX3_1.png",
+"name": "Βρεφική πάνα Babylino Sensitive Cotton Soft No5+ 12-17 Kg SuperPack 126τμχ (3×42τμχ)",
+"price": 29.99
+}
+},
+"1900893": {
+"hash": "bda186beaa",
+"file": "cards/1900893-bda186beaa.jpg",
+"concept": "C5",
+"family": "diapers",
+"share": 0.502,
+"qc": true,
+"built": "2026-12-21T14:09:31",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/06/Babylino-Safe-Nights-Kids-Pants-Boy-13-ετών-48-60kgr-Monthly-Pack-72τεμ-612τεμ.webp",
+"name": "Babylino Safe Nights Kids Pants Boy 13+ ετών 48-60kgr Monthly Pack 72τεμ (6*12τεμ)",
+"price": 29.79
+}
+},
+"1818045": {
+"hash": "227908bb84",
+"file": "cards/1818045-227908bb84.jpg",
+"concept": "C5",
+"family": "diapers",
+"share": 0.506,
+"qc": true,
+"built": "2026-12-21T14:09:31",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2025/09/Babylino-Safe-Nights-Kids-Pants-Girl-8-13ετών-30-48kgr-Monthly-Pack-84τμχ614τμχ.webp",
+"name": "Babylino Safe Nights Kids Pants Girl 8-13ετών 30-48kgr Monthly Pack 84τμχ(6*14τμχ)",
+"price": 32.49
+}
+},
+"1818043": {
+"hash": "705e08ae44",
+"file": "cards/1818043-705e08ae44.jpg",
+"concept": "C5",
+"family": "diapers",
+"share": 0.501,
+"qc": true,
+"built": "2026-12-21T14:09:32",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2025/09/Babylino-Safe-Nights-Kids-Pants-Boy-4-7-ετών-17-30kgr-Monthly-Pack-84τμχ614τμχ.webp",
+"name": "Babylino Safe Nights Kids Pants Boy 4-7 ετών 17-30kgr Monthly Pack 84τμχ(6*14τμχ)",
+"price": 30.39
 }
 }
 }
