@@ -708,7 +708,6 @@ id,image_link
 1952715,https://stefanosdou.github.io/pgo-meta-cards/cards/1952715-55db6f22ea.jpg
 1952717,https://stefanosdou.github.io/pgo-meta-cards/cards/1952717-d2d11f3299.jpg
 1952718,https://stefanosdou.github.io/pgo-meta-cards/cards/1952718-35e8539ce1.jpg
-1952719,https://stefanosdou.github.io/pgo-meta-cards/cards/1952719-cfcf994358.jpg
 1952729,https://stefanosdou.github.io/pgo-meta-cards/cards/1952729-bf0a2149fb.jpg
 1954250,https://stefanosdou.github.io/pgo-meta-cards/cards/1954250-851b76caf8.jpg
 1954251,https://stefanosdou.github.io/pgo-meta-cards/cards/1954251-b8950ac08b.jpg
@@ -1012,6 +1011,7 @@ id,image_link
 1519481,https://stefanosdou.github.io/pgo-meta-cards/cards/1519481-7678ed8e3d.jpg
 1558577,https://stefanosdou.github.io/pgo-meta-cards/cards/1558577-53a4dfb83e.jpg
 1560143,https://stefanosdou.github.io/pgo-meta-cards/cards/1560143-bea1c1c196.jpg
+1649013,https://stefanosdou.github.io/pgo-meta-cards/cards/1649013-9170863ad7.jpg
 1650272,https://stefanosdou.github.io/pgo-meta-cards/cards/1650272-a1e6b06027.jpg
 1651488,https://stefanosdou.github.io/pgo-meta-cards/cards/1651488-f4280f0cf5.jpg
 1671295,https://stefanosdou.github.io/pgo-meta-cards/cards/1671295-91dafd52e6.jpg
@@ -1252,6 +1252,7 @@ id,image_link
 1956508,https://stefanosdou.github.io/pgo-meta-cards/cards/1956508-e3d40cd858.jpg
 1956989,https://stefanosdou.github.io/pgo-meta-cards/cards/1956989-6bbe23f148.jpg
 1956990,https://stefanosdou.github.io/pgo-meta-cards/cards/1956990-f9d542ee48.jpg
+1968412,https://stefanosdou.github.io/pgo-meta-cards/cards/1968412-c81603e88b.jpg
 1968413,https://stefanosdou.github.io/pgo-meta-cards/cards/1968413-d22930c40a.jpg
 1968414,https://stefanosdou.github.io/pgo-meta-cards/cards/1968414-d21e038997.jpg
 1968415,https://stefanosdou.github.io/pgo-meta-cards/cards/1968415-0d652d1ba6.jpg
@@ -1340,6 +1341,7 @@ id,image_link
 1652606,https://stefanosdou.github.io/pgo-meta-cards/cards/1652606-696b70ccc3.jpg
 1664244,https://stefanosdou.github.io/pgo-meta-cards/cards/1664244-800a16b626.jpg
 1668561,https://stefanosdou.github.io/pgo-meta-cards/cards/1668561-8a458a243d.jpg
+1668579,https://stefanosdou.github.io/pgo-meta-cards/cards/1668579-19ebb65a7d.jpg
 1674219,https://stefanosdou.github.io/pgo-meta-cards/cards/1674219-511f651f5f.jpg
 1678914,https://stefanosdou.github.io/pgo-meta-cards/cards/1678914-a64d9eb971.jpg
 1678919,https://stefanosdou.github.io/pgo-meta-cards/cards/1678919-48ded6bb8c.jpg
@@ -1791,14 +1793,12 @@ id,image_link
 1577053,https://www.panesgiaolous.gr/wp-content/uploads/2024/11/100017771-661694041012a18cecbe8030.jpg
 1577544,https://www.panesgiaolous.gr/wp-content/uploads/2024/11/100017915-66685189551698edf03ba49d.jpg
 1582510,https://www.panesgiaolous.gr/wp-content/uploads/2024/12/75-423.webp
-1649013,https://www.panesgiaolous.gr/wp-content/uploads/2025/01/c3cf76ba-de2b-4d05-a8cd-bb6d9b9ec2cd-2.png
 1651983,https://www.panesgiaolous.gr/wp-content/uploads/2025/01/06112025_new-waterwipes-sensitive_99-_9pack-soapberry-1-600x600-1.jpg
 1652607,https://www.panesgiaolous.gr/wp-content/uploads/2025/01/vrefiko-fotaki-nyktos-gia-0-minon-1.webp
 1664127,https://www.panesgiaolous.gr/wp-content/uploads/2025/02/5201410220841.jpg
 1668532,https://www.panesgiaolous.gr/wp-content/uploads/2025/02/Untitled-design-16.png
 1668538,https://www.panesgiaolous.gr/wp-content/uploads/2025/02/cafb67df-b9ab-4ff1-9e4b-a94b1c357c54.png
 1668562,https://www.panesgiaolous.gr/wp-content/uploads/2025/02/Humana-2-γάλα-2ης-βρεφικής-ηλικίας-μετά-τον-6ο-μήνα-Monthly-Pack-800gr-x-4.png
-1668579,https://www.panesgiaolous.gr/wp-content/uploads/2020/11/humana2.png
 1680849,https://www.panesgiaolous.gr/wp-content/uploads/2025/03/C052814030_2-67c74b595839c02b196ad7ef_1741126643.jpg
 1681820,https://www.panesgiaolous.gr/wp-content/uploads/2025/03/Baby-Clementoni-Βρεφικό-Παιχνίδι-Μουσική-Μπάλα-Με-Ζωάκια-Για-3-Μηνών.png
 1683490,https://www.panesgiaolous.gr/wp-content/uploads/2025/04/Septona-Dermasoft-Almond-amp-Tea-Rose-Ανταλλακτικό-Υγρό-Κρεμοσάπουνο-με-Αμύγδαλο-Tea-Rose-750m.png
@@ -1884,10 +1884,10 @@ id,image_link
 1936474,https://www.panesgiaolous.gr/wp-content/uploads/2026/09/TePe-Kids-Extra-Soft-Παιδικές-Οδοντόβουρτσες-4τμχ.webp
 1947786,https://www.panesgiaolous.gr/wp-content/uploads/2026/09/liposan-vanilla-buttercream-lip-balm-main-1947786.webp
 1948316,https://www.panesgiaolous.gr/wp-content/uploads/2026/09/jordan-3-in-1-flosser-36tmch-main-1948316.webp
+1952719,https://www.panesgiaolous.gr/wp-content/uploads/2026/10/pampers-premium-care-no1-double-pack-144-main-1952719.webp
 1954219,https://www.panesgiaolous.gr/wp-content/uploads/2026/10/pampers-pants-no8-double-pack-64-main-1954219.webp
 1954309,https://www.panesgiaolous.gr/wp-content/uploads/2026/10/pampers-premium-care-pants-no5-mini-monthly-pack-100-main-1954309.webp
 1959121,https://www.panesgiaolous.gr/wp-content/uploads/2026/10/pampers-active-baby-mega-monthly-pack-no4-9-14kg-312-main.webp
-1968412,https://www.panesgiaolous.gr/wp-content/uploads/2026/11/lattafa-yara-elixir-eau-de-parfum-100ml-main-1968412.webp
 1971107,https://www.panesgiaolous.gr/wp-content/uploads/2026/11/baby-clementoni-colour-fishing-vrefiko-paixnidi-main.webp
 1977651,https://www.panesgiaolous.gr/wp-content/uploads/2026/12/prada-paradoxe-eau-de-parfum-refill-100ml-main-1977651.webp
 903622,https://www.panesgiaolous.gr/wp-content/uploads/2019/01/80842805_8001090910981_pampers_active_baby_5_1x150_msb_ps.webp
