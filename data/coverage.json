@@ -86,11 +86,11 @@
  },
  "cosmetics": {
   "label": "Καλλυντικά & Περιποίηση",
-  "n": 244,
+  "n": 243,
   "facts": {
-   "brand": 240,
-   "volume": 224,
-   "type": 196,
+   "brand": 239,
+   "volume": 223,
+   "type": 195,
    "ingredient": 29,
    "spf": 17,
    "pieces": 13,
