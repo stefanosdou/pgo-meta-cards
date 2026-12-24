@@ -1,35 +1,35 @@
 {
  "sex": {
   "label": "Sex (προφυλακτικά, λιπαντικά)",
-  "n": 58,
+  "n": 57,
   "facts": {
-   "brand": 57,
-   "volume": 22,
+   "brand": 56,
+   "volume": 21,
    "pieces": 13
   }
  },
  "korean": {
   "label": "Korean Beauty",
-  "n": 188,
+  "n": 187,
   "facts": {
-   "brand": 187,
-   "type": 180,
-   "volume": 148,
-   "ingredient": 117,
+   "brand": 186,
+   "type": 179,
+   "volume": 147,
+   "ingredient": 116,
    "pieces": 27,
    "spf": 14
   }
  },
  "diapers": {
   "label": "Παιδικές πάνες",
-  "n": 327,
+  "n": 326,
   "facts": {
-   "kg": 318,
-   "brand": 316,
-   "size_no": 313,
-   "pieces": 298,
-   "unit_price": 298,
-   "line": 290,
+   "kg": 317,
+   "brand": 315,
+   "size_no": 312,
+   "pieces": 297,
+   "unit_price": 297,
+   "line": 289,
    "pack": 218,
    "multi": 39,
    "dims": 2
@@ -54,11 +54,11 @@
  },
  "vitamins": {
   "label": "Βιταμίνες & Συμπληρώματα",
-  "n": 195,
+  "n": 194,
   "facts": {
-   "brand": 194,
-   "need": 189,
-   "count": 167,
+   "brand": 193,
+   "need": 188,
+   "count": 166,
    "dose": 94,
    "volume": 10,
    "multi": 5,
@@ -86,11 +86,11 @@
  },
  "cosmetics": {
   "label": "Καλλυντικά & Περιποίηση",
-  "n": 243,
+  "n": 241,
   "facts": {
-   "brand": 239,
-   "volume": 223,
-   "type": 194,
+   "brand": 237,
+   "volume": 221,
+   "type": 193,
    "ingredient": 29,
    "spf": 17,
    "pieces": 13,
@@ -99,24 +99,24 @@
  },
  "home": {
   "label": "Σπίτι & Απορρυπαντικά",
-  "n": 216,
+  "n": 214,
   "facts": {
-   "brand": 213,
-   "volume": 117,
+   "brand": 211,
+   "volume": 116,
    "pieces": 50,
-   "washes": 46,
+   "washes": 44,
    "multi": 5,
    "dims": 4
   }
  },
  "baby": {
   "label": "Βρεφικά, φροντίδα & παιχνίδια",
-  "n": 307,
+  "n": 305,
   "facts": {
-   "brand": 272,
-   "volume": 110,
+   "brand": 270,
+   "volume": 109,
    "age": 67,
-   "pieces": 58,
+   "pieces": 57,
    "multi": 5
   }
  },
