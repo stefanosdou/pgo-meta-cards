@@ -26808,5 +26808,19 @@
 "name": "Cry Babies Κλαψουλίνια Tutti Frutti 2021 – Διαδραστική Κούκλα Κλαίει Με Αληθινά Δάκρυα – ΠΙΑ",
 "price": 37.99
 }
+},
+"1887675": {
+"hash": "6f812d973c",
+"file": "cards/1887675-6f812d973c.jpg",
+"concept": "C5",
+"family": "vitamins",
+"share": 0.265,
+"qc": true,
+"built": "2026-12-24T11:51:34",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/05/ZzzQuil-Sleep-Συμπλήρωμα-Διατροφής-με-Μελατονίνη-60-ζελεδάκια-5.webp",
+"name": "ZzzQuil Sleep Συμπλήρωμα Διατροφής με Μελατονίνη, 60 ζελεδάκια",
+"price": 15.95
+}
 }
 }

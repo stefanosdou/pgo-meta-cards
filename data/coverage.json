@@ -22,15 +22,15 @@
  },
  "diapers": {
   "label": "Παιδικές πάνες",
-  "n": 322,
+  "n": 327,
   "facts": {
-   "kg": 313,
-   "brand": 311,
-   "size_no": 308,
-   "pieces": 294,
-   "unit_price": 294,
-   "line": 285,
-   "pack": 214,
+   "kg": 318,
+   "brand": 316,
+   "size_no": 313,
+   "pieces": 298,
+   "unit_price": 298,
+   "line": 290,
+   "pack": 218,
    "multi": 39,
    "dims": 2
   }
@@ -54,11 +54,11 @@
  },
  "vitamins": {
   "label": "Βιταμίνες & Συμπληρώματα",
-  "n": 194,
+  "n": 195,
   "facts": {
-   "brand": 193,
-   "need": 188,
-   "count": 166,
+   "brand": 194,
+   "need": 189,
+   "count": 167,
    "dose": 94,
    "volume": 10,
    "multi": 5,
@@ -77,10 +77,10 @@
  },
  "oral": {
   "label": "Στοματική υγιεινή",
-  "n": 97,
+  "n": 96,
   "facts": {
-   "brand": 97,
-   "volume": 34,
+   "brand": 96,
+   "volume": 33,
    "pieces": 24
   }
  },
@@ -111,11 +111,11 @@
  },
  "baby": {
   "label": "Βρεφικά, φροντίδα & παιχνίδια",
-  "n": 313,
+  "n": 307,
   "facts": {
-   "brand": 278,
-   "volume": 116,
-   "age": 69,
+   "brand": 272,
+   "volume": 110,
+   "age": 67,
    "pieces": 58,
    "multi": 5
   }
