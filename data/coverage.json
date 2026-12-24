@@ -10,12 +10,12 @@
  },
  "korean": {
   "label": "Korean Beauty",
-  "n": 190,
+  "n": 189,
   "facts": {
-   "brand": 189,
-   "type": 182,
-   "volume": 150,
-   "ingredient": 119,
+   "brand": 188,
+   "type": 181,
+   "volume": 149,
+   "ingredient": 118,
    "pieces": 27,
    "spf": 14
   }
@@ -86,11 +86,11 @@
  },
  "cosmetics": {
   "label": "Καλλυντικά & Περιποίηση",
-  "n": 244,
+  "n": 243,
   "facts": {
-   "brand": 240,
-   "volume": 224,
-   "type": 195,
+   "brand": 239,
+   "volume": 223,
+   "type": 194,
    "ingredient": 29,
    "spf": 17,
    "pieces": 13,
