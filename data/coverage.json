@@ -1,10 +1,10 @@
 {
  "sex": {
   "label": "Sex (προφυλακτικά, λιπαντικά)",
-  "n": 58,
+  "n": 57,
   "facts": {
-   "brand": 57,
-   "volume": 22,
+   "brand": 56,
+   "volume": 21,
    "pieces": 13
   }
  },
@@ -99,23 +99,23 @@
  },
  "home": {
   "label": "Σπίτι & Απορρυπαντικά",
-  "n": 214,
+  "n": 213,
   "facts": {
-   "brand": 211,
+   "brand": 210,
    "volume": 116,
    "pieces": 50,
-   "washes": 44,
+   "washes": 43,
    "multi": 5,
    "dims": 4
   }
  },
  "baby": {
   "label": "Βρεφικά, φροντίδα & παιχνίδια",
-  "n": 299,
+  "n": 301,
   "facts": {
-   "brand": 264,
-   "volume": 109,
-   "age": 66,
+   "brand": 266,
+   "volume": 108,
+   "age": 67,
    "pieces": 56,
    "multi": 5
   }
