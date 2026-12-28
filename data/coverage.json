@@ -10,11 +10,11 @@
  },
  "korean": {
   "label": "Korean Beauty",
-  "n": 183,
+  "n": 184,
   "facts": {
-   "brand": 182,
-   "type": 176,
-   "volume": 144,
+   "brand": 183,
+   "type": 177,
+   "volume": 145,
    "ingredient": 114,
    "pieces": 27,
    "spf": 14
@@ -22,14 +22,14 @@
  },
  "diapers": {
   "label": "Παιδικές πάνες",
-  "n": 324,
+  "n": 323,
   "facts": {
-   "kg": 315,
-   "brand": 313,
-   "size_no": 310,
-   "pieces": 295,
-   "unit_price": 295,
-   "line": 287,
+   "kg": 314,
+   "brand": 312,
+   "size_no": 309,
+   "pieces": 294,
+   "unit_price": 294,
+   "line": 286,
    "pack": 216,
    "multi": 39,
    "dims": 2
@@ -37,18 +37,18 @@
  },
  "incontinence": {
   "label": "Ακράτεια",
-  "n": 115,
+  "n": 113,
   "facts": {
-   "pieces": 109,
-   "brand": 107,
-   "unit_price": 106,
-   "size": 77,
-   "absorb": 63,
-   "line": 44,
+   "pieces": 107,
+   "brand": 105,
+   "unit_price": 104,
+   "size": 75,
+   "absorb": 62,
+   "line": 43,
    "pack": 36,
-   "multi": 19,
+   "multi": 18,
    "dims": 17,
-   "size_no": 16,
+   "size_no": 15,
    "kg": 1
   }
  },
@@ -86,10 +86,10 @@
  },
  "cosmetics": {
   "label": "Καλλυντικά & Περιποίηση",
-  "n": 240,
+  "n": 239,
   "facts": {
-   "brand": 236,
-   "volume": 220,
+   "brand": 235,
+   "volume": 219,
    "type": 193,
    "ingredient": 29,
    "spf": 17,
