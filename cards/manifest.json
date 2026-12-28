@@ -26822,5 +26822,19 @@
 "name": "ZzzQuil Sleep Συμπλήρωμα Διατροφής με Μελατονίνη, 60 ζελεδάκια",
 "price": 15.95
 }
+},
+"1850979": {
+"hash": "84bf130fa6",
+"file": "cards/1850979-84bf130fa6.jpg",
+"concept": "C5",
+"family": "cosmetics",
+"share": 0.184,
+"qc": true,
+"built": "2026-12-28T17:28:29",
+"from": {
+"image": "https://www.panesgiaolous.gr/wp-content/uploads/2026/01/FD-RECONSTRIA-RESTRUCTURING-CREAM-200ML.jpg",
+"name": "FD RECONSTRIA RESTRUCTURING CREAM 200ML",
+"price": 19.95
+}
 }
 }
