@@ -37,18 +37,18 @@
  },
  "incontinence": {
   "label": "Ακράτεια",
-  "n": 111,
+  "n": 109,
   "facts": {
-   "pieces": 105,
-   "brand": 104,
-   "unit_price": 102,
-   "size": 74,
+   "pieces": 104,
+   "brand": 102,
+   "unit_price": 101,
+   "size": 72,
    "absorb": 61,
-   "line": 42,
-   "pack": 35,
+   "line": 41,
+   "pack": 34,
    "dims": 17,
-   "multi": 17,
-   "size_no": 14,
+   "multi": 16,
+   "size_no": 13,
    "kg": 1
   }
  },
