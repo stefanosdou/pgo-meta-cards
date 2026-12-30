@@ -10,12 +10,12 @@
  },
  "korean": {
   "label": "Korean Beauty",
-  "n": 183,
+  "n": 182,
   "facts": {
-   "brand": 182,
-   "type": 178,
-   "volume": 146,
-   "ingredient": 116,
+   "brand": 181,
+   "type": 177,
+   "volume": 145,
+   "ingredient": 115,
    "pieces": 27,
    "spf": 14
   }
@@ -77,10 +77,10 @@
  },
  "oral": {
   "label": "Στοματική υγιεινή",
-  "n": 95,
+  "n": 96,
   "facts": {
-   "brand": 95,
-   "volume": 33,
+   "brand": 96,
+   "volume": 34,
    "pieces": 24
   }
  },
@@ -111,10 +111,10 @@
  },
  "baby": {
   "label": "Βρεφικά, φροντίδα & παιχνίδια",
-  "n": 306,
+  "n": 307,
   "facts": {
-   "brand": 271,
-   "volume": 112,
+   "brand": 272,
+   "volume": 113,
    "age": 66,
    "pieces": 57,
    "multi": 5
