@@ -22,15 +22,15 @@
  },
  "diapers": {
   "label": "Παιδικές πάνες",
-  "n": 323,
+  "n": 320,
   "facts": {
-   "kg": 314,
-   "brand": 313,
-   "size_no": 309,
-   "pieces": 294,
-   "unit_price": 294,
-   "line": 286,
-   "pack": 217,
+   "brand": 311,
+   "kg": 311,
+   "size_no": 306,
+   "pieces": 291,
+   "unit_price": 291,
+   "line": 283,
+   "pack": 214,
    "multi": 39,
    "dims": 2
   }
@@ -67,11 +67,11 @@
  },
  "wipes": {
   "label": "Μωρομάντηλα",
-  "n": 49,
+  "n": 50,
   "facts": {
-   "pieces": 49,
-   "unit_price": 49,
-   "brand": 46,
+   "pieces": 50,
+   "unit_price": 50,
+   "brand": 47,
    "multi": 26
   }
  },
@@ -122,10 +122,10 @@
  },
  "health": {
   "label": "Υγεία & Υγιεινή",
-  "n": 34,
+  "n": 33,
   "facts": {
-   "brand": 34,
-   "pieces": 20,
+   "brand": 33,
+   "pieces": 19,
    "dims": 4,
    "volume": 3
   }
