@@ -10,12 +10,12 @@
  },
  "korean": {
   "label": "Korean Beauty",
-  "n": 182,
+  "n": 180,
   "facts": {
-   "brand": 181,
-   "type": 177,
-   "volume": 145,
-   "ingredient": 115,
+   "brand": 179,
+   "type": 175,
+   "volume": 143,
+   "ingredient": 113,
    "pieces": 27,
    "spf": 14
   }
@@ -67,29 +67,29 @@
  },
  "wipes": {
   "label": "Μωρομάντηλα",
-  "n": 50,
+  "n": 49,
   "facts": {
-   "pieces": 50,
-   "unit_price": 50,
-   "brand": 47,
-   "multi": 26
+   "pieces": 49,
+   "unit_price": 49,
+   "brand": 46,
+   "multi": 25
   }
  },
  "oral": {
   "label": "Στοματική υγιεινή",
-  "n": 96,
+  "n": 95,
   "facts": {
-   "brand": 96,
-   "volume": 34,
+   "brand": 95,
+   "volume": 33,
    "pieces": 24
   }
  },
  "cosmetics": {
   "label": "Καλλυντικά & Περιποίηση",
-  "n": 235,
+  "n": 234,
   "facts": {
-   "brand": 231,
-   "volume": 215,
+   "brand": 230,
+   "volume": 214,
    "type": 189,
    "ingredient": 28,
    "spf": 16,
@@ -111,11 +111,11 @@
  },
  "baby": {
   "label": "Βρεφικά, φροντίδα & παιχνίδια",
-  "n": 306,
+  "n": 302,
   "facts": {
-   "brand": 271,
-   "volume": 112,
-   "age": 66,
+   "brand": 267,
+   "volume": 108,
+   "age": 65,
    "pieces": 57,
    "multi": 5
   }
